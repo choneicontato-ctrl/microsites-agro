@@ -4,3 +4,5 @@ node_modules/
 *.log
 .changed-slugs.txt
 watchdog-alert.md
+impact-alert.md
+gsc-alert.md

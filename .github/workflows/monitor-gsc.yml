@@ -1,0 +1,38 @@
+name: Monitor Google Search Console API
+
+on:
+  schedule:
+    - cron: '0 13 1,15 * *' # Dias 1 e 15 às 10:00 BRT (13:00 UTC)
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  audit-gsc:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run Google Search Console API audit
+        env:
+          GSC_SERVICE_ACCOUNT_JSON: ${{ secrets.GSC_SERVICE_ACCOUNT_JSON }}
+        run: node check-gsc.mjs
+
+      - name: Open alert issue if access or sitemap error found
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            if (!fs.existsSync('gsc-alert.md')) return;
+            const body = fs.readFileSync('gsc-alert.md', 'utf8');
+            const date = new Date().toISOString().split('T')[0];
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `[GSC Audit] Alerta de indexação/sitemap (${date})`,
+              body
+            });

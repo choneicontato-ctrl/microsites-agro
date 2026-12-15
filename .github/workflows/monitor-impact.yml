@@ -1,0 +1,49 @@
+name: Monitor Impact.com API
+
+on:
+  schedule:
+    - cron: '0 16 * * *' # Diário às 13:00 BRT (16:00 UTC)
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  check-impact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Check Impact.com API campaigns
+        env:
+          IMPACT_ACCOUNT_SID: ${{ secrets.IMPACT_ACCOUNT_SID }}
+          IMPACT_AUTH_TOKEN: ${{ secrets.IMPACT_AUTH_TOKEN }}
+        run: node check-impact.mjs
+
+      - name: Notify via GitHub Issue if new brand approved
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            if (!fs.existsSync('impact-alert.md')) return;
+            const body = fs.readFileSync('impact-alert.md', 'utf8');
+            const title = '[Impact Approved] Nova marca aprovada na Impact.com';
+            const openIssues = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              per_page: 30
+            });
+            if (openIssues.data.some((i) => i.title === title && i.body === body)) {
+              console.log('Identical Impact approval issue already open; skipping duplicate.');
+              return;
+            }
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title,
+              body
+            });
