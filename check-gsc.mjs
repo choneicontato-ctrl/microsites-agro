@@ -4,8 +4,8 @@ import crypto from 'node:crypto';
 
 const rawCreds = process.env.GSC_SERVICE_ACCOUNT_JSON;
 if (!rawCreds) {
-  console.error('GSC_SERVICE_ACCOUNT_JSON not set.');
-  process.exit(1);
+  console.log('GSC_SERVICE_ACCOUNT_JSON not configured yet; skipping until 24h GSC propagation completes.');
+  process.exit(0);
 }
 
 const creds = JSON.parse(rawCreds);
