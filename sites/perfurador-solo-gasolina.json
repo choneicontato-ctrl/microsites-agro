@@ -1,0 +1,66 @@
+{
+  "slug": "perfurador-solo-gasolina",
+  "projectName": "perfurador-solo-gasolina",
+  "siteUrl": "https://perfurador-solo-gasolina.pages.dev",
+  "siteName": "Guia da Roça: Perfurador de Solo",
+  "title": "Perfurador de Solo a Gasolina para Mourão e Plantio: Guia (2026)",
+  "description": "Qual perfurador de solo comprar para fazer cerca e plantar mudas na fazenda? Veja cilindradas (52cc vs 63cc), brocas e preços na Shopee.",
+  "niche": "Ferramentas Rurais",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-10",
+  "hero": {
+    "badge": "Ferramentas para Fazenda",
+    "headline": "Perfurador de Solo a Gasolina: Como Escolher para Mourões de Cerca e Plantio",
+    "subheadline": "Compare modelos 52cc e 63cc, tamanhos de broca (100mm, 150mm, 200mm e 300mm) e cuidados em solo com pedra."
+  },
+  "products": [
+    {
+      "name": "Perfurador de Solo a Gasolina 52cc / 63cc com Brocas",
+      "bestFor": "Fazer buracos para mourões de cerca e plantio de mudas",
+      "power": "52cc a 63cc (2 Tempos)",
+      "flow": "Brocas de 100mm a 300mm",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWq5yBZ5",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront",
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-matw8mmk5kvt0a"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Perfurador de solo 52cc ou 63cc: qual tem mais força?",
+      "answer": "O de 52cc atende muito bem solos macios e brocas de até 200mm. Para terra dura, argilosa ou brocas largas de 250mm e 300mm, o motor de 63cc entrega mais torque e cansa menos.",
+      "tip": "Em solo muito seco, molhar o ponto antes facilita muito a perfuração.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWq5yBZ5",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Qual tamanho de broca usar para mourão de cerca?",
+      "answer": "Para estacas e mourões comuns (10 a 15 cm de diâmetro), a broca de 150mm ou 200mm é a mais usada. Para mourões esticadores grossos ou palanques, use broca de 250mm ou 300mm.",
+      "tip": "Um prolongador de broca permite chegar a 1,20m de profundidade.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWq5yBZ5",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "O perfurador de solo quebra se bater em pedra ou raiz?",
+      "answer": "Se travar em pedra ou raiz grossa, o impacto pode danificar a caixa de redução ou dar tranco no operador. Modelos com mola amortecedora na broca reduzem muito esse risco.",
+      "tip": "Segure firme com as duas mãos e nunca force se sentir que travou em pedra.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWq5yBZ5",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Qual a mistura de óleo 2 tempos no perfurador de solo?",
+      "answer": "A proporção padrão na maioria dos perfuradores 52cc/63cc é 25:1 (40 ml de óleo 2 tempos por litro de gasolina). Sempre confira o manual do fabricante.",
+      "tip": "Use graxa na caixa de engrenagens periodicamente.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWq5yBZ5",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Quantos buracos por hora um perfurador de solo faz?",
+      "answer": "Em solo normal, um operador faz de 40 a 80 buracos por hora — rendendo até 5x mais rápido que a cavadeira manual.",
+      "tip": "Trabalhar em dupla (um operando e outro limpando) dobra a produtividade.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWq5yBZ5",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

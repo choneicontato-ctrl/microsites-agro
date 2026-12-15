@@ -1,0 +1,38 @@
+{
+  "slug": "pulverizador-agricola",
+  "projectName": "pulverizador-agricola",
+  "siteUrl": "https://pulverizador-agricola.pages.dev",
+  "siteName": "Guia da Roça: Pulverizador",
+  "title": "Pulverizador Costal a Bateria ou Gasolina: Dúvidas Reais e Melhores Modelos (2026)",
+  "description": "Qual pulverizador costal escolher para horta, pomar e pastagem? Compare modelos a bateria 20L e a gasolina na Shopee e Mercado Livre.",
+  "niche": "Defensivos e Irrigação",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Pulverizador Costal a Bateria vs Gasolina: Qual Vale Mais a Pena na Roça",
+    "subheadline": "Tire dúvidas sobre pressão, autonomia da bateria, capacidade de 20 litros e bicos de pulverização."
+  },
+  "products": [
+    {
+      "name": "Pulverizador Costal Elétrico a Bateria 20 Litros",
+      "bestFor": "Hortas, pomares e aplicação sem esforço manual",
+      "power": "Bateria 12V recarregável",
+      "flow": "Tanque 20 Litros",
+      "shopeeUrl": "https://s.shopee.com.br/5fqzeH1epR",
+      "mlUrl": "https://lista.mercadolivre.com.br/pulverizador-costal-eletrico-bateria-20l",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820la-mvykhzx3g83lba"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Quantas horas dura a bateria do pulverizador costal elétrico?",
+      "answer": "Em média, uma bateria 12V 8Ah ou 12Ah rende de 4 a 6 horas de trabalho contínuo, suficiente para aplicar de 10 a 15 tanques de 20 litros.",
+      "tip": "Lave o tanque e os bicos com água limpa após cada aplicação para não entupir a bomba.",
+      "shopeeUrl": "https://s.shopee.com.br/5fqzeH1epR",
+      "mlUrl": "https://lista.mercadolivre.com.br/pulverizador-costal-bateria"
+    }
+  ]
+}

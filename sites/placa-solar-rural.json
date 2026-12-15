@@ -1,0 +1,66 @@
+{
+  "slug": "placa-solar-rural",
+  "projectName": "placa-solar-rural",
+  "siteUrl": "https://placa-solar-rural.pages.dev",
+  "siteName": "Guia da Roça: Placa Solar",
+  "title": "Kit Energia Solar para Sítio e Fazenda: Preços e Dimensionamento (2026)",
+  "description": "Quantas placas solares precisa para uma chácara ou fazenda sem energia elétrica? Veja kits de 150W, 330W e 550W na Shopee.",
+  "niche": "Energia Solar Rural",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-10",
+  "hero": {
+    "badge": "Energia Solar no Campo",
+    "headline": "Kit Placa Solar para Sítio e Fazenda: Como Montar Energia Própria na Roça",
+    "subheadline": "Tire dúvidas sobre placas de 150W a 550W, controlador MPPT vs PWM e ligação em série ou paralelo."
+  },
+  "products": [
+    {
+      "name": "Kit Energia Solar Off-Grid Completo (Placa + Controlador MPPT + Cabos)",
+      "bestFor": "Chácaras, ranchos, iluminação e bombeamento",
+      "power": "300W a 1100W",
+      "flow": "Alta eficiência monocristalina",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m9-mn0ayyh1xj445b"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual a diferença entre controlador de carga PWM e MPPT?",
+      "answer": "O controlador MPPT aproveita até 30% mais energia das placas solares do que o PWM e permite usar placas grandes (de 330W a 550W) em baterias de 12V ou 24V sem perder potência.",
+      "tip": "Se usar placas acima de 200W, escolha sempre controlador MPPT.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Placa solar monocristalina ou policristalina: qual gera mais?",
+      "answer": "A placa monocristalina (células mais escuras) tem maior eficiência, ocupa menos espaço e gera melhor em dias parcialmente nublados.",
+      "tip": "Limpe a poeira das placas a cada 2 ou 3 meses para manter a geração máxima.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Para que lado devo apontar a placa solar no Brasil?",
+      "answer": "No Brasil (hemisfério sul), as placas solares devem ficar inclinadas e apontadas para o Norte geográfico, livres de sombra de árvores ou postes.",
+      "tip": "A inclinação ideal costuma ficar próxima à latitude da sua cidade (entre 15° e 25°).",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Quantas placas preciso para manter um freezer no sítio?",
+      "answer": "Um freezer horizontal pequeno consome cerca de 1,2 kWh por dia. Em média, 2 placas de 400W a 550W com controlador MPPT e banco de baterias adequado dão conta com folga.",
+      "tip": "Freezers com selo Procel A consomem bem menos bateria à noite.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Qual cabo usar entre a placa solar e o controlador?",
+      "answer": "Use sempre cabo solar específico (4mm² ou 6mm² com proteção UV e dupla isolação) e conectores MC4 bem crimpados para evitar perda de energia e aquecimento.",
+      "tip": "Nunca use fio comum de tomada exposto ao sol e à chuva.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

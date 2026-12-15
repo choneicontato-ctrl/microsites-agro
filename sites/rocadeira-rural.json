@@ -1,0 +1,61 @@
+{
+  "slug": "rocadeira-rural",
+  "projectName": "rocadeira-rural",
+  "siteUrl": "https://rocadeira-rural.pages.dev",
+  "siteName": "Guia da Roça: Roçadeira",
+  "title": "Roçadeira a Gasolina para Roça e Fazenda: Dúvidas Reais e Melhores Modelos (2026)",
+  "description": "Qual roçadeira a gasolina comprar para capim alto, braquiária e pasto? Tire dúvidas sobre cilindradas, mistura de óleo 2T e ofertas na Shopee e Mercado Livre.",
+  "niche": "Máquinas e Ferramentas Rurais",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Roçadeira a Gasolina para Sítio e Fazenda: Qual Comprar Sem Quebrar na Primeira Semana",
+    "subheadline": "Respondemos as dúvidas mais comuns sobre cilindradas (43cc vs 52cc vs 63cc), lâmina vs nylon e mistura de óleo 2 tempos."
+  },
+  "products": [
+    {
+      "name": "Roçadeira Lateral a Gasolina 52cc (Uso Intenso)",
+      "bestFor": "Capim alto, braquiária e limpeza de pasto",
+      "power": "52cc (aprox. 2.0 HP)",
+      "flow": "Lâmina 3 pontas + carretel nylon",
+      "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
+      "mlUrl": "https://lista.mercadolivre.com.br/rocadeira-a-gasolina-52cc",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mt17bfeixrlw74"
+    },
+    {
+      "name": "Roçadeira Costal a Gasolina 43cc / 52cc",
+      "bestFor": "Terrenos inclinados, morros e barrancos",
+      "power": "43cc a 52cc",
+      "flow": "Eixo flexível ergonômico",
+      "shopeeUrl": "https://s.shopee.com.br/gSJJAuaAY",
+      "mlUrl": "https://lista.mercadolivre.com.br/rocadeira-costal-gasolina",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8257s-mvq1i1zf52pv92"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual a diferença entre roçadeira 43cc, 52cc e 63cc?",
+      "answer": "A 43cc atende bem chácaras e quintais com mato médio. Para fazenda, braquiária fechada e serviço pesado o dia todo, a 52cc entrega o melhor equilíbrio entre força, peso e consumo. Modelos 63cc são mais fortes, porém mais pesados e gastam mais combustível.",
+      "tip": "Para uso diário no sítio, 52cc com cinto duplo confortável faz muita diferença.",
+      "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
+      "mlUrl": "https://lista.mercadolivre.com.br/rocadeira-gasolina-52cc-profissional"
+    },
+    {
+      "question": "Qual a mistura certa de óleo 2 tempos na gasolina?",
+      "answer": "A proporção mais comum em roçadeiras modernas é 25:1 (40 ml de óleo 2T para cada 1 litro de gasolina) ou 40:1/50:1 dependendo do óleo e do manual. Nunca use gasolina pura, pois o motor trava em poucos minutos.",
+      "tip": "Use sempre o frasco medidor que acompanha a máquina e misture apenas o que vai usar na semana.",
+      "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
+      "mlUrl": "https://lista.mercadolivre.com.br/oleo-2-tempos-rocadeira"
+    },
+    {
+      "question": "Quando usar fio de nylon e quando usar lâmina de aço?",
+      "answer": "O fio de nylon é ideal para grama baixa, perto de cercas, muros e árvores (para não ferir o tronco). Já a lâmina de 2 ou 3 pontas é indispensável para capim alto, colonião e mato grosso.",
+      "tip": "Sempre use caneleira, óculos de proteção e protetor auricular ao trabalhar com lâmina.",
+      "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
+      "mlUrl": "https://lista.mercadolivre.com.br/lamina-3-pontas-rocadeira"
+    }
+  ]
+}

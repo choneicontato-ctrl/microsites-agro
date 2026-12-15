@@ -1,0 +1,47 @@
+name: Portfolio Watchdog (30 Sites + 8 Repos)
+
+on:
+  schedule:
+    - cron: '0 12 * * 1' # Segundas às 09:00 BRT (12:00 UTC)
+  workflow_dispatch:
+
+permissions:
+  issues: write
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run portfolio health check
+        id: check
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node watchdog.mjs
+
+      - name: Open alert issue if problems found
+        if: steps.check.outcome == 'failure'
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            if (!fs.existsSync('watchdog-alert.md')) return;
+            const body = fs.readFileSync('watchdog-alert.md', 'utf8');
+            const date = new Date().toISOString().split('T')[0];
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `[Watchdog] Alerta semanal do portfólio (${date})`,
+              body
+            });
+
+      - name: Fail job when watchdog alerts
+        if: steps.check.outcome == 'failure'
+        run: |
+          cat watchdog-alert.md || true
+          exit 1

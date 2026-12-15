@@ -1,0 +1,66 @@
+{
+  "slug": "motobomba-agua-rural",
+  "projectName": "motobomba-agua-rural",
+  "siteUrl": "https://motobomba-agua-rural.pages.dev",
+  "siteName": "Guia da Roça: Motobomba",
+  "title": "Motobomba a Gasolina e Elétrica para Irrigação: Guia Completo (2026)",
+  "description": "Qual motobomba comprar para puxar água de rio, açude ou represa na fazenda? Veja altura manométrica, vazão e melhores kits na Shopee.",
+  "niche": "Irrigação e Água Rural",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-10",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Motobomba a Gasolina ou Elétrica para Fazenda: Como Escolher Sem Errar",
+    "subheadline": "Respondemos as maiores dúvidas sobre altura manométrica, sucção, 1\" vs 2\" vs 3\" e consumo de combustível na irrigação."
+  },
+  "products": [
+    {
+      "name": "Motobomba a Gasolina 7HP 2 Polegadas Auto-Escorvante",
+      "bestFor": "Irrigação de pasto, horta e enchimento de caixa d'água",
+      "power": "7HP 4 Tempos",
+      "flow": "Até 36.000 L/hora",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhp1rar9569t32"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual a diferença entre motobomba auto-escorvante e centrífuga?",
+      "answer": "A motobomba auto-escorvante puxa água mesmo com ar na tubulação após encher apenas a carcaça, sendo ideal para rios e açudes. A centrífuga comum exige válvula de pé (crivo) bem vedada e mangote totalmente cheio de água.",
+      "tip": "Sempre instale válvula de retenção na ponta da mangueira de sucção.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Motobomba 2 polegadas ou 3 polegadas: qual escolher?",
+      "answer": "A de 2 polegadas (7HP) entrega ótima pressão e vazão para chácaras e pequenas irrigações. A de 3 polegadas move muito mais volume de água, ideal para encher tanques grandes ou caminhão-pipa.",
+      "tip": "Nunca reduza o diâmetro da mangueira de sucção abaixo da entrada da bomba.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Quantos metros de altura uma motobomba 7HP consegue jogar água?",
+      "answer": "A maioria das motobombas 7HP auto-escorvantes tem altura manométrica máxima entre 25 e 32 metros (MCA) e sucção máxima de 7 a 8 metros verticais.",
+      "tip": "Deixe a motobomba o mais próximo possível da lâmina d'água para não perder força na sucção.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Qual óleo usar na motobomba a gasolina 4 tempos?",
+      "answer": "Use óleo para motor 4 tempos SAE 10W30 ou 20W50 no cárter (nunca misture óleo na gasolina). Troque o óleo após as primeiras 20 horas e depois a cada 50 horas.",
+      "tip": "Motobombas com sensor de nível de óleo desligam sozinhas se o óleo baixar.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Motobomba a gasolina ou a diesel: qual gasta menos?",
+      "answer": "Para uso esporádico (1 a 2 horas por dia), a gasolina é mais leve e barata. Para irrigação contínua o dia inteiro, a motobomba a diesel dura mais e consome menos combustível.",
+      "tip": "Use filtro na entrada do mangote para evitar que areia e folhas travem o rotor.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

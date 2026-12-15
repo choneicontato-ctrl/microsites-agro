@@ -1,0 +1,91 @@
+{
+  "slug": "bomba-solar-roca",
+  "projectName": "bomba-solar-roca",
+  "siteUrl": "https://bomba-solar-roca.pages.dev",
+  "siteName": "Guia da Roça: Bomba Solar",
+  "title": "Bomba d'Água Solar para Poço e Roça: Dúvidas Reais, Preços e Melhores Kits (2026)",
+  "description": "Tire todas as dúvidas sobre bomba d'água solar para poço artesiano, caipira e cisterna na fazenda ou chácara. Veja qual escolher na Shopee e Mercado Livre.",
+  "niche": "Energia Solar e Água na Roça",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Bomba d'Água Solar para Poço, Fazenda e Chácara: Tudo o que Você Precisa Saber",
+    "subheadline": "Respondemos as maiores dúvidas do Google, TikTok, Instagram e Facebook sobre bombas solares 12V, 24V e kits completos para não jogar dinheiro fora."
+  },
+  "products": [
+    {
+      "name": "Bomba Submersa Solar 12V/24V Tipo Caneta (Poço Artesiano)",
+      "bestFor": "Poços artesianos profundos (20m a 80m)",
+      "power": "200W a 370W",
+      "flow": "Até 1.200 L/hora",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://lista.mercadolivre.com.br/bomba-agua-solar-poco-artesiano",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825az-mv279ztj2ux585"
+    },
+    {
+      "name": "Kit Bomba Solar Completa com Placa e Controlador",
+      "bestFor": "Quem quer ligar e usar sem erro de voltagem",
+      "power": "300W a 550W",
+      "flow": "Até 2.000 L/hora",
+      "shopeeUrl": "https://s.shopee.com.br/9KkGAlOdyu",
+      "mlUrl": "https://lista.mercadolivre.com.br/kit-bomba-agua-solar-completo",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-miexxd46x69yc8"
+    },
+    {
+      "name": "Bomba Solar 12V Compacta (Torpedo / Superfície)",
+      "bestFor": "Poço caipira, cisterna, açude e bebedouro de gado",
+      "power": "120W a 180W",
+      "flow": "Até 800 L/hora",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdBuH6",
+      "mlUrl": "https://lista.mercadolivre.com.br/bomba-12v-solar-poco",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mj8lciz9f6kmeb"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual a diferença entre bomba para poço caipira e poço artesiano?",
+      "answer": "Para poço caipira, cisterna ou açude (água a poucos metros de profundidade), bombas menores de 12V ou 24V tipo torpedo ou de superfície resolvem bem. Já para poço artesiano profundo (acima de 20m a 30m), você precisa de uma bomba submersa tipo 'caneta' ou helicoidal, sempre conferindo a altura manométrica total até a caixa d'água.",
+      "tip": "Meça a distância da lâmina d'água até o topo da caixa d'água antes de comprar.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://lista.mercadolivre.com.br/bomba-solar-poco-artesiano"
+    },
+    {
+      "question": "O anúncio barato vem com o painel solar ou é só a bomba?",
+      "answer": "Essa é a maior pegadinha na Shopee e no Mercado Livre. Muitos anúncios entre R$ 150 e R$ 400 vendem APENAS a bomba. Você ainda precisará comprar a placa solar, cabos e conectores MC4. Se não quiser dor de cabeça com compatibilidade, prefira o 'Kit Completo Solar' que já traz bomba, placa e controlador.",
+      "tip": "Sempre leia a descrição completa e confira a lista de itens inclusos.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://lista.mercadolivre.com.br/kit-bomba-solar-com-placa"
+    },
+    {
+      "question": "Posso ligar a bomba solar direto na placa sem controlador?",
+      "answer": "Depende do modelo, mas na maioria dos casos ligar sem o controlador (driver/MPPT) ou em voltagem errada (12V, 24V, 48V) queima o motor na hora e faz você perder a garantia. Kits prontos já vêm com o controlador dimensionado para proteger a bomba.",
+      "tip": "Respeite exatamente a voltagem (12V, 24V ou 48V) indicada na etiqueta da bomba.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://lista.mercadolivre.com.br/controlador-bomba-solar"
+    },
+    {
+      "question": "A bomba solar funciona em dia nublado ou à noite?",
+      "answer": "Em dias nublados a vazão diminui porque há menos sol, e à noite ela desliga (a menos que você use um sistema com banco de baterias, o que encarece o projeto). O segredo na fazenda é bombear durante o dia para uma caixa d'água elevada, garantindo água por gravidade 24 horas.",
+      "tip": "Dimensione a caixa d'água para pelo menos 2 dias de consumo da propriedade.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://lista.mercadolivre.com.br/bomba-agua-solar-rural"
+    },
+    {
+      "question": "Quais cuidados tomar ao comprar bomba solar na Shopee e Mercado Livre?",
+      "answer": "Verifique as avaliações com fotos de outros produtores rurais, dê preferência a vendedores que emitem Nota Fiscal e oferecem garantia nacional (como marcas conhecidas no agro: Anauger, Lepono, WDM, Claw). Confira também o valor do frete, pois placas solares têm dimensões grandes.",
+      "tip": "Filtre por vendedores com boa reputação e leia os comentários de 1 a 3 estrelas para ver defeitos comuns.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://lista.mercadolivre.com.br/bomba-solar-anauger"
+    },
+    {
+      "question": "Quantas placas solares precisa para uma bomba submersa 24V de 370W?",
+      "answer": "Como os painéis sofrem perdas em dias nublados, recomenda-se dimensionar de 30% a 50% a mais de potência: entre 450W e 600W no total. Você pode usar 1 placa de 450W a 550W (com controlador MPPT compatível) ou 2 placas de 200W ligadas conforme o manual do controlador da bomba.",
+      "tip": "Nunca ligue placas de alta tensão direto na bomba sem conferir o limite Voc do controlador.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

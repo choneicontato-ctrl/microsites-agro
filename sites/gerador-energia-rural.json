@@ -1,0 +1,38 @@
+{
+  "slug": "gerador-energia-rural",
+  "projectName": "gerador-energia-rural",
+  "siteUrl": "https://gerador-energia-rural.pages.dev",
+  "siteName": "Guia da Roça: Gerador de Energia",
+  "title": "Gerador de Energia para Fazenda e Sítio: Dúvidas Reais, KVA e Preços (2026)",
+  "description": "Qual gerador de energia comprar para manter freezer, ordenhadeira e bomba d'água funcionando quando falta luz na fazenda?",
+  "niche": "Energia Rural",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Gerador de Energia para Fazenda: Como Calcular os Watts Sem Queimar Nada",
+    "subheadline": "Entenda a diferença entre gerador a gasolina e a diesel, partida elétrica e pico de partida de motores."
+  },
+  "products": [
+    {
+      "name": "Gerador de Energia a Gasolina 3000W / 3500W (3.5 KVA)",
+      "bestFor": "Sítios, chácaras, freezers e iluminação",
+      "power": "3.000W a 3.500W",
+      "flow": "Bivolt 110V/220V",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://lista.mercadolivre.com.br/gerador-de-energia-gasolina-3000w",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-823ra-mpb6xu00cgss69"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Gerador de 3000W toca bomba d'água e freezer ao mesmo tempo?",
+      "answer": "Motores elétricos (como bomba d'água e freezer) dão um pico de partida de até 3x a potência nominal. Some os Watts dos aparelhos e deixe sempre uma folga de pelo menos 30% a 40%.",
+      "tip": "Nunca ligue o gerador diretamente na tomada da casa sem chave reversora.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://lista.mercadolivre.com.br/gerador-energia-rural"
+    }
+  ]
+}

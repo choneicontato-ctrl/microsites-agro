@@ -1,0 +1,65 @@
+{
+  "slug": "desnatadeira-leite-eletrica",
+  "projectName": "desnatadeira-leite-eletrica",
+  "siteUrl": "https://desnatadeira-leite-eletrica.pages.dev",
+  "siteName": "Guia da Roça: Desnatadeira",
+  "title": "Desnatadeira de Leite Elétrica e Manual: Guia Completo (2026)",
+  "description": "Qual desnatadeira de leite comprar para fazer nata, manteiga e queijo na fazenda? Compare modelos de 50L/h a 120L/h na Shopee.",
+  "niche": "Laticínios Artesanais",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-10",
+  "hero": {
+    "badge": "Laticínios na Fazenda",
+    "headline": "Desnatadeira de Leite Elétrica e Manual: Como Fazer Nata e Manteiga em Casa",
+    "subheadline": "Tire dúvidas sobre vazão (litros/hora), temperatura ideal do leite para desnatar e regulagem do creme."
+  },
+  "products": [
+    {
+      "name": "Desnatadeira de Leite Elétrica Inox 50L a 100L/Hora",
+      "bestFor": "Produção de nata fresca, manteiga artesanal e leite desnatado",
+      "power": "Bivolt / 110V-220V",
+      "flow": "50 a 100 Litros/hora",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=desnatadeira+de+leite+eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual a temperatura ideal do leite para passar na desnatadeira?",
+      "answer": "O leite deve estar morno, entre 35°C e 40°C (quase na temperatura em que sai da vaca). Se o leite estiver gelado, a gordura endurece e entope os pratos da desnatadeira.",
+      "tip": "Se o leite já esfriou na geladeira, amorne em banho-maria até 38°C antes de desnatar.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=desnatadeira+de+leite+eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Desnatadeira manual ou elétrica: qual vale mais a pena?",
+      "answer": "A manual atende bem quem tira até 10-15 litros por dia. Acima disso, a desnatadeira elétrica mantém a rotação constante (7.000 a 10.000 RPM), extraindo mais nata sem cansar o braço.",
+      "tip": "Espere o motor atingir a rotação máxima antes de abrir a torneirinha do leite.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=desnatadeira+de+leite+eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Quantos litros de nata dá 10 litros de leite na desnatadeira?",
+      "answer": "Depende da raça da vaca e da regulagem do parafuso do creme, mas em média 10 litros de leite rendem de 0,8 a 1,2 litro de nata bem espessa.",
+      "tip": "Ajuste o parafuso de regulagem aos poucos se quiser a nata mais grossa (para manteiga) ou mais fina.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=desnatadeira+de+leite+eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Por que a desnatadeira está jogando nata junto com o leite desnatado?",
+      "answer": "Os motivos mais comuns são: leite frio (abaixo de 32°C), rotação baixa do motor ou abertura rápida demais da torneira antes de o tambor estabilizar.",
+      "tip": "Coe o leite antes de colocar na bacia superior para não entupir os furos dos pratos.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=desnatadeira+de+leite+eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Como lavar os pratos da desnatadeira corretamente?",
+      "answer": "Desmonte o tambor logo após terminar, enxágue os pratos em água morna com detergente neutro para tirar a gordura e seque bem antes de montar novamente.",
+      "tip": "Respeite a numeração ou ordem dos pratos ao montar o tambor.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=desnatadeira+de+leite+eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

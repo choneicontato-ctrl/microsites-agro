@@ -1,0 +1,66 @@
+{
+  "slug": "chocadeira-automatica-ovos",
+  "projectName": "chocadeira-automatica-ovos",
+  "siteUrl": "https://chocadeira-automatica-ovos.pages.dev",
+  "siteName": "Guia da Roça: Chocadeira",
+  "title": "Chocadeira Elétrica Automática de Ovos: Guia Completo e Dúvidas (2026)",
+  "description": "Qual chocadeira automática comprar para ovos de galinha, codorna e pato? Veja temperatura, umidade, rolagem e ofertas na Shopee.",
+  "niche": "Avicultura Rural",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-10",
+  "hero": {
+    "badge": "Avicultura no Sítio e Fazenda",
+    "headline": "Chocadeira Automática de Ovos: Como Escolher e Ter Alta Taxa de Eclosão",
+    "subheadline": "Respondemos as maiores dúvidas sobre temperatura ideal (37.7°C), umidade, viragem automática e capacidade de ovos."
+  },
+  "products": [
+    {
+      "name": "Chocadeira Elétrica Automática 60 / 120 Ovos com Ovoscópio",
+      "bestFor": "Galinha caipira, codorna, pato e ganso",
+      "power": "110V ou 220V (Bivolt/12V)",
+      "flow": "Viragem automática a cada 2h",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lp-mm3s1f480busc6"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual a temperatura e umidade ideal na chocadeira de ovos de galinha?",
+      "answer": "A temperatura padrão é de 37,7°C a 37,8°C durante os 21 dias. A umidade deve ficar entre 50% e 55% nos primeiros 18 dias, subindo para 65% a 70% nos últimos 3 dias para facilitar a saída do pintinho.",
+      "tip": "Mantenha a bandeja de água sempre abastecida e evite abrir a chocadeira nos últimos 3 dias.",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Chocadeira com rolagem automática vale a pena?",
+      "answer": "Sim! A rolagem automática vira os ovos a cada 1 ou 2 horas, evitando que o embrião grude na casca e garantindo aquecimento uniforme sem precisar virar na mão.",
+      "tip": "Desligue a rolagem automática no 18º dia (3 dias antes de nascer).",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Posso ligar a chocadeira na bateria 12V se faltar energia na roça?",
+      "answer": "Modelos com entrada auxiliar 12V (ou ligados a um nobreak/inversor) mantêm o aquecimento funcionando se acabar a luz na fazenda, evitando perder a ninhada inteira.",
+      "tip": "Se faltar luz em chocadeira comum, cubra com um cobertor grosso para segurar o calor.",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Para que serve a ovoscopia e quando fazer?",
+      "answer": "A ovoscopia (usar uma lanterna forte no ovo) serve para ver se o ovo está galado. Faça no 7º dia para retirar ovos inférteis (claros) e evitar que estraguem dentro da chocadeira.",
+      "tip": "Muitas chocadeiras já vêm com ovoscópio LED embutido na tampa.",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Como higienizar a chocadeira após os pintinhos nascerem?",
+      "answer": "Retire todas as cascas, lave as grades e a bandeja de água com água e detergente neutro, e passe álcool 70% ou desinfetante próprio antes da próxima incubação.",
+      "tip": "Nunca use água sanitária forte diretamente nas partes metálicas ou sensores.",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

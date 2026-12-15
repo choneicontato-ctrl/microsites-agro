@@ -1,0 +1,38 @@
+{
+  "slug": "bebedouro-automatico-gado",
+  "projectName": "bebedouro-automatico-gado",
+  "siteUrl": "https://bebedouro-automatico-gado.pages.dev",
+  "siteName": "Guia da Roça: Bebedouro Rural",
+  "title": "Bebedouro Automático para Gado, Cavalos e Porcos: Dúvidas Reais (2026)",
+  "description": "Como escolher bebedouro automático com boia de alta vazão para pasto, baia de cavalos e criação de suínos na fazenda.",
+  "niche": "Pecuária e Manejo",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Bebedouro Automático para Gado e Cavalos: Água Limpa Sem Desperdício",
+    "subheadline": "Veja qual material dura mais (inox, polietileno ou ferro fundido) e como escolher a boia certa."
+  },
+  "products": [
+    {
+      "name": "Bebedouro Automático Inox com Boia para Gado e Cavalos",
+      "bestFor": "Baias, piquetes e confinamento",
+      "power": "Válvula Boia Automática",
+      "flow": "Reposição contínua",
+      "shopeeUrl": "https://s.shopee.com.br/gSJh24Eh4",
+      "mlUrl": "https://lista.mercadolivre.com.br/bebedouro-automatico-gado-inox",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mr2pkvimkn460c"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Bebedouro de plástico (polietileno) ou inox: qual dura mais no pasto?",
+      "answer": "O inox é praticamente indestrutível e mais higiênico para baias e currais. Já o polietileno com proteção UV é excelente e mais econômico para grandes cochos de pasto.",
+      "tip": "Proteja a boia com tampa metálica para o gado não quebrar.",
+      "shopeeUrl": "https://s.shopee.com.br/gSJh24Eh4",
+      "mlUrl": "https://lista.mercadolivre.com.br/boia-alta-vazao-bebedouro-gado"
+    }
+  ]
+}

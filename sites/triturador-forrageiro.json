@@ -1,0 +1,54 @@
+{
+  "slug": "triturador-forrageiro",
+  "projectName": "triturador-forrageiro",
+  "siteUrl": "https://triturador-forrageiro.pages.dev",
+  "siteName": "Guia da Roça: Triturador Forrageiro",
+  "title": "Triturador Forrageiro e Ensiladeira: Dúvidas Reais, CV e Melhores Modelos (2026)",
+  "description": "Qual triturador forrageiro comprar para capim-elefante, cana e milho na fazenda? Veja dúvidas sobre motor 2CV, 3CV, monofásico ou a gasolina.",
+  "niche": "Nutrição Animal e Silagem",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Triturador Forrageiro para Fazenda e Sítio: Como Escolher a Potência Certa",
+    "subheadline": "Respondemos as maiores dúvidas sobre trituradores elétricos e a gasolina para picar capim, cana-de-açúcar e fazer silagem."
+  },
+  "products": [
+    {
+      "name": "Triturador Forrageiro Elétrico 2CV / 3CV",
+      "bestFor": "Pequenas e médias propriedades com energia elétrica",
+      "power": "2CV a 3CV (Monofásico)",
+      "flow": "800 a 1.500 kg/hora (verde)",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://lista.mercadolivre.com.br/triturador-forrageiro-eletrico-2cv",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-821f9-mgns8f1069721e"
+    },
+    {
+      "name": "Triturador Forrageiro a Gasolina 6.5HP / 7HP",
+      "bestFor": "Locais sem energia ou com rede fraca",
+      "power": "6.5HP a 7HP",
+      "flow": "1.200 a 2.000 kg/hora",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://lista.mercadolivre.com.br/triturador-forrageiro-gasolina",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-821f9-mgns8f1069721e"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Motor de 2CV ou 3CV: qual escolher para picar capim-elefante e cana?",
+      "answer": "Para até 10 a 15 cabeças de gado, um triturador de 2CV atende bem. Se você precisa picar grande volume de cana ou fazer silagem de milho/capiaçu com frequência, o de 3CV tem muito mais folga e não embucha fácil.",
+      "tip": "Confira se a rede elétrica da sua roça aguenta a partida do motor sem cair a tensão.",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://lista.mercadolivre.com.br/triturador-forrageiro-3cv"
+    },
+    {
+      "question": "Qual a diferença entre triturador forrageiro e ensiladeira?",
+      "answer": "O triturador forrageiro pica o capim/cana e também mói grãos secos (usando peneiras). Já a ensiladeira é focada em picagem uniforme de alta produção para silagem, geralmente com rolos recolhedores.",
+      "tip": "Se você também quer fazer quirera de milho para galinhas e porcos, escolha um triturador com jogo de peneiras.",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://lista.mercadolivre.com.br/triturador-forrageiro-com-peneiras"
+    }
+  ]
+}

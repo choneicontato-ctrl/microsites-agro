@@ -1,0 +1,66 @@
+{
+  "slug": "inversor-solar-offgrid",
+  "projectName": "inversor-solar-offgrid",
+  "siteUrl": "https://inversor-solar-offgrid.pages.dev",
+  "siteName": "Guia da Roça: Inversor Solar",
+  "title": "Inversor Solar Off-Grid para Sítio e Fazenda: Onda Pura e Potência (2026)",
+  "description": "Qual inversor solar off-grid comprar para tocar geladeira, freezer, TV e bomba d'água na roça? Entenda 12V/24V/48V e onda senoidal pura.",
+  "niche": "Energia Solar Rural",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-10",
+  "hero": {
+    "badge": "Energia Solar no Campo",
+    "headline": "Inversor Solar Off-Grid para Fazenda e Sítio: Como Escolher Sem Queimar Aparelhos",
+    "subheadline": "Tudo sobre onda senoidal pura vs modificada, pico de partida de geladeira e sistemas 12V, 24V ou 48V."
+  },
+  "products": [
+    {
+      "name": "Inversor Solar Off-Grid Onda Senoidal Pura 3000W / 4000W",
+      "bestFor": "Geladeira, freezer, iluminação e ferramentas no sítio",
+      "power": "3000W contínuos (pico 6000W)",
+      "flow": "12V / 24V / 48V para 110V ou 220V",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mht39zfzjls1a5"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual a diferença entre inversor de onda senoidal pura e onda modificada?",
+      "answer": "O inversor de onda senoidal pura entrega energia limpa igual à da concessionária, sendo obrigatório para geladeira, freezer, bomba d'água, TV e motores. O de onda modificada pode aquecer e queimar motores elétricos.",
+      "tip": "Para casa na roça, compre sempre onda senoidal pura.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Quantos Watts precisa para tocar uma geladeira e freezer no sítio?",
+      "answer": "Embora uma geladeira consuma 150W a 250W rodando, o compressor dá um pico de partida de 1.000W a 1.500W. Por isso, recomenda-se um inversor de pelo menos 2000W a 3000W contínuos.",
+      "tip": "Se for ligar bomba d'água junto, prefira 3000W ou 4000W.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Sistema solar off-grid 12V, 24V ou 48V: qual é melhor?",
+      "answer": "12V é indicado para sistemas pequenos (até 1000W). Para 2000W a 3000W, o 24V usa cabos mais finos e esquenta menos. Acima de 4000W, o padrão mais eficiente é 48V.",
+      "tip": "A voltagem do inversor deve ser exatamente igual à do seu banco de baterias.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "O que é inversor híbrido off-grid com MPPT integrado?",
+      "answer": "É um aparelho 3 em 1 que já traz o controlador de carga MPPT, o carregador de baterias e o inversor de tensão no mesmo equipamento, facilitando muito a instalação na fazenda.",
+      "tip": "Instale sempre disjuntores CC e DPS para proteção contra raios.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Posso ligar o inversor direto na placa solar sem bateria?",
+      "answer": "Inversores off-grid tradicionais precisam de bateria para estabilizar a tensão. Apenas inversores híbridos específicos (com função batteryless) ou inversores grid-tie funcionam sem bateria.",
+      "tip": "Use baterias estacionárias ou LiFePO4 próprias para energia solar.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

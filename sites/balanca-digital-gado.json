@@ -1,0 +1,66 @@
+{
+  "slug": "balanca-digital-gado",
+  "projectName": "balanca-digital-gado",
+  "siteUrl": "https://balanca-digital-gado.pages.dev",
+  "siteName": "Guia da Roça: Balança de Gado",
+  "title": "Balança Digital para Pesagem de Gado: Guia Completo e Preços (2026)",
+  "description": "Qual balança eletrônica comprar para pesar bois, vacas e bezerros no curral? Veja barras de pesagem, capacidade (1500kg a 3000kg) e ofertas.",
+  "niche": "Pecuária de Corte e Leite",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-10",
+  "hero": {
+    "badge": "Manejo Pecuário",
+    "headline": "Balança Digital para Gado no Curral: Como Escolher Sem Errar",
+    "subheadline": "Tudo sobre barras de pesagem, indicador digital com trava de movimento, bateria recarregável e instalação no brete."
+  },
+  "products": [
+    {
+      "name": "Kit Balança Digital para Gado 2000kg / 3000kg com Barras",
+      "bestFor": "Pesagem de bovinos no tronco ou gaiola do curral",
+      "power": "Bateria interna recarregável + Bivolt",
+      "flow": "Capacidade 2.000 kg a 3.000 kg",
+      "shopeeUrl": "https://s.shopee.com.br/115A5dlIdf",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-822xv-mi3eod0m641vb1"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Balança digital de 1500kg ou 3000kg: qual escolher para gado?",
+      "answer": "Para bezerros e vacas leves, 1500kg atende. Porém, se você pesa bois erados ou instala as barras embaixo de um tronco de madeira/aço pesado, escolha 2000kg ou 3000kg para ter folga estrutural.",
+      "tip": "Lembre-se que o peso do próprio tronco/gaiola fica sobre as barras (tara).",
+      "shopeeUrl": "https://s.shopee.com.br/115A5dlIdf",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "O que é a função 'congela peso' (filtro de movimento) na balança?",
+      "answer": "Como o boi se mexe dentro do tronco, o visor comum ficaria oscilando. O indicador pecuário estabiliza e trava o peso real automaticamente em 2 a 3 segundos mesmo com o animal em movimento.",
+      "tip": "Sempre compre indicador específico para pesagem animal (com estabilização).",
+      "shopeeUrl": "https://s.shopee.com.br/115A5dlIdf",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "A balança funciona no curral sem energia elétrica?",
+      "answer": "Sim! A maioria dos indicadores pecuários possui bateria interna recarregável com autonomia de 20 a 40 horas de trabalho no curral.",
+      "tip": "Recarregue o indicador na sede um dia antes da apartação.",
+      "shopeeUrl": "https://s.shopee.com.br/115A5dlIdf",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Como instalar as barras de pesagem no curral?",
+      "answer": "As duas barras devem ficar sobre uma base de concreto firme e nivelada (sem torção), parafusadas embaixo da gaiola ou tronco de contenção.",
+      "tip": "Proteja os cabos das células de carga dentro de conduíte para evitar mordida de ratos ou pisoteio.",
+      "shopeeUrl": "https://s.shopee.com.br/115A5dlIdf",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Vale a pena usar balança com leitor de brinco eletrônico?",
+      "answer": "Para fazendas com mais de 100 cabeças ou confinamento, o leitor de brinco (RFID) ligado à balança registra o ganho de peso diário (GMD) de cada animal sem erro de anotação.",
+      "tip": "Mesmo sem RFID, pesar o lote a cada 60 dias já evita prejuízo na venda e na vermifugação.",
+      "shopeeUrl": "https://s.shopee.com.br/115A5dlIdf",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

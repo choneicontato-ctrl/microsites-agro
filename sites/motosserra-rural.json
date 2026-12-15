@@ -1,0 +1,38 @@
+{
+  "slug": "motosserra-rural",
+  "projectName": "motosserra-rural",
+  "siteUrl": "https://motosserra-rural.pages.dev",
+  "siteName": "Guia da Roça: Motosserra",
+  "title": "Motosserra a Gasolina para Fazenda e Sítio: Dúvidas Reais e Melhores Modelos (2026)",
+  "description": "Qual motosserra a gasolina comprar para cortar lenha, mourões e árvores caídas na fazenda? Veja cilindradas, sabre e ofertas na Shopee e Mercado Livre.",
+  "niche": "Ferramentas Rurais",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Motosserra a Gasolina para Roça e Fazenda: Qual Cilindrada Escolher",
+    "subheadline": "Respondemos as maiores dúvidas sobre sabre 16 a 20 polegadas, mistura 2 tempos e manutenção para trabalho pesado."
+  },
+  "products": [
+    {
+      "name": "Motosserra a Gasolina 52cc / 58cc Sabre 18 ou 20 Polegadas",
+      "bestFor": "Corte de lenha, mourões e árvores médias",
+      "power": "52cc a 58cc",
+      "flow": "Sabre 45cm a 50cm",
+      "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
+      "mlUrl": "https://lista.mercadolivre.com.br/motosserra-a-gasolina-52cc",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m1-ms194s7pqrrb17"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual o tamanho de sabre ideal para uso na fazenda?",
+      "answer": "Para uso geral no sítio (lenha, galhos, mourões de cerca), um sabre de 16 a 18 polegadas com motor entre 45cc e 55cc é o mais equilibrado e seguro.",
+      "tip": "Use sempre óleo lubrificante próprio para corrente, nunca óleo queimado.",
+      "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
+      "mlUrl": "https://lista.mercadolivre.com.br/motosserra-gasolina-profissional"
+    }
+  ]
+}

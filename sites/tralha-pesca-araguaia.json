@@ -1,0 +1,54 @@
+{
+  "slug": "tralha-pesca-araguaia",
+  "projectName": "tralha-pesca-araguaia",
+  "siteUrl": "https://tralha-pesca-araguaia.pages.dev",
+  "siteName": "Guia Tralha de Pesca Araguaia",
+  "title": "Carretilha, Vara e Iscas para Pirarara e Tucunaré no Rio Araguaia (2026)",
+  "description": "Guia técnico de tralha de pesca para o Rio Araguaia, Mozarlândia, Aruanã e Cocalinho. Veja qual carretilha, linha e isca artificial escolher na Shopee.",
+  "niche": "Equipamentos de Pesca",
+  "author": "Equipe Campo & Araguaia",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Equipamentos Testados no Araguaia",
+    "headline": "Carretilha, Vara e Linha para Pirarara, Pintado e Tucunaré no Rio Araguaia",
+    "subheadline": "Não perca o peixe da sua vida por linha fraca ou freio ruim. Veja o que funciona de verdade em Mozarlândia, Aruanã e Cocalinho."
+  },
+  "products": [
+    {
+      "name": "Carretilha Perfil Alto Pesca Pesada (Pirarara e Piraíba)",
+      "bestFor": "Peixes de couro acima de 20kg no Araguaia",
+      "power": "Drag 10kg a 18kg",
+      "flow": "Alta capacidade de linha",
+      "shopeeUrl": "https://s.shopee.com.br/9AQrQnbQGX",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-820mg-mnnovozw0butb6"
+    },
+    {
+      "name": "Kit Iscas Artificiais Tucunaré e Cachorra",
+      "bestFor": "Pesca esportiva em lagos de Mozarlândia e Crixás",
+      "power": "Superfície e meia-água",
+      "flow": "Garatéias reforçadas",
+      "shopeeUrl": "https://s.shopee.com.br/6VQ6Fu2gyj",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront",
+      "image": "https://cf.shopee.com.br/file/cn-11134207-820l4-mo9fs9093y1b3b"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual linha usar para pirarara e piraíba no Rio Araguaia?",
+      "answer": "Para pirarara e piraíba em poços com galhadas, o ideal é linha monofilamento 0,80mm a 0,90mm (ou multifilamento 80lb a 100lb com líder de fluorcarbono 0,90mm para resistir ao atrito nas pedras e paus).",
+      "tip": "Sempre confira o nó e troque os últimos 2 metros de linha após fisgar um peixe grande.",
+      "shopeeUrl": "https://s.shopee.com.br/9AQrQnbQGX",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Carretilha perfil alto ou molinete grande: qual é melhor no Araguaia?",
+      "answer": "A carretilha perfil alto tem freio mais forte, melhor controle de soltura da linha na correnteza e maior durabilidade para peixes de couro pesados. O molinete grande funciona, mas cansa mais na briga.",
+      "tip": "Lubrifique os rolamentos e o distribuidor de linha após cada pescaria na areia do Araguaia.",
+      "shopeeUrl": "https://s.shopee.com.br/9AQrQnbQGX",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

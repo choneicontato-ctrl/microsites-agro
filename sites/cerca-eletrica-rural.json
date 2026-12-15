@@ -1,0 +1,77 @@
+{
+  "slug": "cerca-eletrica-rural",
+  "projectName": "cerca-eletrica-rural",
+  "siteUrl": "https://cerca-eletrica-rural.pages.dev",
+  "siteName": "Guia da Roça: Cerca Elétrica",
+  "title": "Cerca Elétrica Rural e Eletrificador: Dúvidas Reais, Joules e Melhores Kits (2026)",
+  "description": "Tire todas as dúvidas sobre cerca elétrica rural para gado, cavalos e ovelhas. Aprenda a escolher o eletrificador certo na Shopee e Mercado Livre.",
+  "niche": "Cercamento Rural",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Cerca Elétrica Rural: Como Escolher o Eletrificador Certo Sem Perder Choque",
+    "subheadline": "Respondemos as maiores dúvidas do Google, TikTok e Facebook sobre joules, aterramento, energia solar e fios para fazenda e chácara."
+  },
+  "products": [
+    {
+      "name": "Eletrificador Rural Solar 12V (Autônomo)",
+      "bestFor": "Pastos distantes sem energia elétrica",
+      "power": "2 a 5 Joules",
+      "flow": "Alcance de 30 km a 60 km",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://lista.mercadolivre.com.br/eletrificador-cerca-eletrica-solar-rural",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82599-mfu4o6gwo9vtbe"
+    },
+    {
+      "name": "Eletrificador Bivolt 110V/220V (Rede Elétrica)",
+      "bestFor": "Sede, curral e áreas próximas à tomada",
+      "power": "3 a 8 Joules",
+      "flow": "Alcance de 50 km a 120 km",
+      "shopeeUrl": "https://s.shopee.com.br/5qAPScFe31",
+      "mlUrl": "https://lista.mercadolivre.com.br/eletrificador-cerca-rural-bivolt",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-823py-moib3je97mrx0f"
+    },
+    {
+      "name": "Kit Isoladores + Placa de Advertência + Arame Ovalado",
+      "bestFor": "Instalação completa e dentro da lei",
+      "power": "Acessórios",
+      "flow": "Alta durabilidade",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75sh9Dt",
+      "mlUrl": "https://lista.mercadolivre.com.br/isolador-cerca-eletrica-rural",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mt3785de7tond2"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "O choque da cerca elétrica rural pode matar o gado ou uma pessoa?",
+      "answer": "Não. O eletrificador rural emite pulsos de alta tensão (5.000V a 10.000V) com amperagem extremamente baixa e duração de frações de segundo. Isso dá um susto forte que afasta o animal, mas não é fatal para animais ou pessoas saudáveis.",
+      "tip": "Nunca use eletrificador caseiro ligado direto na tomada; use apenas aparelhos certificados.",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://lista.mercadolivre.com.br/eletrificador-cerca-rural-certificado"
+    },
+    {
+      "question": "Como escolher a potência certa? Olho os quilômetros ou os Joules?",
+      "answer": "Sempre olhe os Joules liberados (potência de saída), e não apenas a metragem da caixa. Multiplique o perímetro da área pelo número de fios eletrificados para saber a extensão real. Para gado e pasto com algum capim encostando, aparelhos acima de 2 a 4 Joules têm desempenho muito superior.",
+      "tip": "Se tiver 1 km de cerca com 3 fios, você precisa dimensionar para 3 km de fio.",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://lista.mercadolivre.com.br/eletrificador-cerca-rural-joules"
+    },
+    {
+      "question": "Por que a cerca elétrica fica fraca ou sem choque no final da linha?",
+      "answer": "Os dois maiores vilões são: mato/capim encostando nos fios (que rouba a energia para o chão) e aterramento mal feito. Em solo seco, use pelo menos 3 a 4 hastes de aterramento profundas, interligadas e em local úmido.",
+      "tip": "Faça a roçada embaixo da cerca regularmente e confira as emendas dos fios.",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://lista.mercadolivre.com.br/haste-aterramento-cerca-eletrica"
+    },
+    {
+      "question": "Vale a pena comprar eletrificador com placa solar?",
+      "answer": "Sim, especialmente para piquetes e pastos longe da sede onde não há energia elétrica. O painel solar mantém a bateria 12V carregada automaticamente, reduzindo visitas para recarga.",
+      "tip": "Posicione a placa solar voltada para o norte (no Brasil) e sem sombra de árvores.",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://lista.mercadolivre.com.br/kit-cerca-eletrica-solar-rural"
+    }
+  ]
+}

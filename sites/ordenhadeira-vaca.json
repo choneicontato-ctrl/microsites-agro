@@ -1,0 +1,45 @@
+{
+  "slug": "ordenhadeira-vaca",
+  "projectName": "ordenhadeira-vaca",
+  "siteUrl": "https://ordenhadeira-vaca.pages.dev",
+  "siteName": "Guia da Roça: Ordenhadeira",
+  "title": "Ordenhadeira Mecânica Balde ao Pé: Dúvidas Reais e Melhores Modelos (2026)",
+  "description": "Qual ordenhadeira mecânica comprar para poucas vacas no sítio ou fazenda? Veja dúvidas sobre motor, bomba de vácuo e ofertas na Shopee e Mercado Livre.",
+  "niche": "Pecuária Leiteira",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Ordenhadeira Mecânica para Sítio e Fazenda: Como Escolher Sem Errar",
+    "subheadline": "Respondemos as maiores dúvidas sobre ordenhadeira balde ao pé, 1 ou 2 conjuntos, bomba de vácuo a seco ou a óleo."
+  },
+  "products": [
+    {
+      "name": "Ordenhadeira Mecânica Balde ao Pé 1 Conjunto Inox",
+      "bestFor": "Até 15 vacas em lactação",
+      "power": "Motor 1CV ou 2CV",
+      "flow": "1 conjunto de teteiras",
+      "shopeeUrl": "https://s.shopee.com.br/4fySSPjjUD",
+      "mlUrl": "https://lista.mercadolivre.com.br/ordenhadeira-mecanica-balde-ao-pe",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mf3gb6jr3uh2c8"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Ordenhadeira com bomba de vácuo a óleo ou a seco: qual é melhor?",
+      "answer": "A bomba lubrificada a óleo dura mais e esquenta menos em ordenhas longas, sendo a preferida na maioria das fazendas. A bomba a seco não precisa de troca de óleo, mas exige atenção maior às palhetas.",
+      "tip": "Verifique sempre o nível do óleo antes de ligar a ordenhadeira.",
+      "shopeeUrl": "https://s.shopee.com.br/4fySSPjjUD",
+      "mlUrl": "https://lista.mercadolivre.com.br/ordenhadeira-mecanica-completa"
+    },
+    {
+      "question": "A ordenhadeira machuca o úbere da vaca?",
+      "answer": "Não, desde que o vácuo esteja regulado corretamente (geralmente entre 42 e 45 kPa para balde ao pé) e as teteiras sejam trocadas no prazo recomendado.",
+      "tip": "Nunca deixe o conjunto ligado depois que o leite parar de sair.",
+      "shopeeUrl": "https://s.shopee.com.br/4fySSPjjUD",
+      "mlUrl": "https://lista.mercadolivre.com.br/teteira-ordenhadeira-silicone"
+    }
+  ]
+}

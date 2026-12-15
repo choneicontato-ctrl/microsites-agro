@@ -1,0 +1,66 @@
+{
+  "slug": "motocultivador-tratorito",
+  "projectName": "motocultivador-tratorito",
+  "siteUrl": "https://motocultivador-tratorito.pages.dev",
+  "siteName": "Guia da Roça: Motocultivador",
+  "title": "Motocultivador e Tratorito a Gasolina ou Diesel: Guia Completo (2026)",
+  "description": "Vale a pena comprar motocultivador (tratorito) para horta, mandioca e pequena lavoura? Veja potência, enxadas rotativas e preços.",
+  "niche": "Maquinário Agrícola",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-10",
+  "hero": {
+    "badge": "Maquinário para Pequena Lavoura",
+    "headline": "Motocultivador (Tratorito) para Sítio e Horta: Qual Modelo Comprar",
+    "subheadline": "Tire dúvidas sobre motocultivador 7HP a gasolina vs diesel, largura de corte e acessórios como sulcador e carreta."
+  },
+  "products": [
+    {
+      "name": "Motocultivador Tratorito 7HP a Gasolina com Enxadas Rotativas",
+      "bestFor": "Hortas, canteiros, mandioca, milho e capina entre linhas",
+      "power": "7HP 4 Tempos",
+      "flow": "Largura de corte 80cm a 100cm",
+      "shopeeUrl": "https://s.shopee.com.br/6VQ6FrUiM2",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-7rasj-mat0dkj157qa4e"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Motocultivador 7HP a gasolina aguenta terra dura?",
+      "answer": "Sim, mas em solo muito compactado recomenda-se fazer uma primeira passada rasa para quebrar a crosta e uma segunda passada para aprofundar o preparo dos canteiros.",
+      "tip": "Se a terra estiver esturricada de seca, irrigue um dia antes para render mais.",
+      "shopeeUrl": "https://s.shopee.com.br/6VQ6FrUiM2",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Qual a diferença entre motocultivador a gasolina e a diesel?",
+      "answer": "O modelo a gasolina (7HP) é mais leve, fácil de manobrar em hortas pequenas e mais barato. O modelo a diesel (7HP a 10HP) tem mais torque para solos pesados e puxar carretinha agrícola.",
+      "tip": "Verifique se o modelo tem marcha à ré — ajuda muito em espaços apertados.",
+      "shopeeUrl": "https://s.shopee.com.br/6VQ6FrUiM2",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Quais acessórios posso acoplar no tratorito?",
+      "answer": "Além das enxadas rotativas, você pode acoplar sulcador (para abrir leiras de mandioca e batata), arado, roçadeira frontal e até carretinha agrícola para transporte no sítio.",
+      "tip": "Confira o tipo de engate antes de comprar implementos extras.",
+      "shopeeUrl": "https://s.shopee.com.br/6VQ6FrUiM2",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Quantos litros de gasolina o motocultivador gasta por hora?",
+      "answer": "Um motocultivador 7HP 4 tempos consome em média de 1,2 a 1,8 litro de gasolina por hora de trabalho pesado.",
+      "tip": "Limpe o filtro de ar banhado a óleo após cada jornada em terra seca.",
+      "shopeeUrl": "https://s.shopee.com.br/6VQ6FrUiM2",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Qual a profundidade que o motocultivador alcança?",
+      "answer": "As enxadas rotativas padrão trabalham entre 15 cm e 25 cm de profundidade, ideal para hortaliças, feijão, milho e preparo de canteiros.",
+      "tip": "Ajuste a haste de profundidade traseira para controlar a velocidade de avanço.",
+      "shopeeUrl": "https://s.shopee.com.br/6VQ6FrUiM2",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "pesca-rio-araguaia-mozarlandia",
+  "projectName": "pesca-rio-araguaia-mozarlandia",
+  "siteUrl": "https://pesca-rio-araguaia-mozarlandia.pages.dev",
+  "siteName": "Guia Pesca Araguaia & Mozarlândia",
+  "title": "Pescaria em Mozarlândia, Aruanã e Rio Araguaia: Melhores Equipamentos e Dicas (2026)",
+  "description": "Guia completo de pesca esportiva em Mozarlândia-GO, Aruanã, Cocalinho, Crixás e Nova Crixás. Veja qual vara, isca e equipamento levar para o Rio Araguaia.",
+  "niche": "Pesca Esportiva Rio Araguaia",
+  "author": "Equipe Campo & Araguaia",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Regional: Mozarlândia • Aruanã • Cocalinho • Araguaia",
+    "headline": "Pescaria no Rio Araguaia (Mozarlândia, Aruanã e Cocalinho): O Guia Definitivo",
+    "subheadline": "Respondemos as maiores dúvidas dos pescadores de Mozarlândia, Crixás e Nova Crixás sobre épocas de pesca, tralha pesada e equipamentos na Shopee."
+  },
+  "products": [
+    {
+      "name": "Kit Vara e Carretilha Pesca Pesada Rio Araguaia",
+      "bestFor": "Pirarara, Piraíba, Pintado e Cachara no Araguaia",
+      "power": "Ação Pesada (60 a 120 lbs)",
+      "flow": "Alta resistência",
+      "shopeeUrl": "https://s.shopee.com.br/60TpexJ10N",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m3-mu3amu272q6bba"
+    },
+    {
+      "name": "Caixa Térmica Grande 45L a 70L para Pesca e Acampamento",
+      "bestFor": "Manter gelo e peixe fresco na beira do Rio Araguaia",
+      "power": "Isolamento térmico reforçado",
+      "flow": "45L a 70 Litros",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=caixa+termica+grande+pesca",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual a melhor época para pescar no Rio Araguaia em Mozarlândia, Aruanã e Cocalinho?",
+      "answer": "A melhor temporada vai de maio a setembro (época da seca/vazante), quando o nível do Rio Araguaia baixa, formam-se as praias de areia e os peixes ficam concentrados nos poços e canais, facilitando a pesca em Mozarlândia, Aruanã e Cocalinho.",
+      "tip": "Respeite sempre o período da Piracema (novembro a fevereiro) em Goiás e Mato Grosso.",
+      "shopeeUrl": "https://s.shopee.com.br/60TpexJ10N",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Qual equipamento levar para pescar em Mozarlândia, Crixás e Nova Crixás?",
+      "answer": "Para peixes de couro no Araguaia e rios da região de Crixás, leve vara de 60 a 120 libras, carretilha perfil alto com boa capacidade de linha (0,60mm a 0,90mm ou multifilamento 80lb+) e anzóis encastoados reforçados.",
+      "tip": "Leve também um conjunto leve/médio para tucunaré e matrinxã nas lagoas marginais.",
+      "shopeeUrl": "https://s.shopee.com.br/60TpexJ10N",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Precisa de licença de pesca para pescar no Rio Araguaia em Goiás?",
+      "answer": "Sim. Para pesca amadora embarcada ou desembarcada em Mozarlândia, Aruanã e Cocalinho, é obrigatório portar a Licença de Pesca Amadora (federal ou estadual/GO) válida e documento com foto.",
+      "tip": "Guarde o comprovante da licença no celular e impresso em saquinho plástico na caixa de pesca.",
+      "shopeeUrl": "https://s.shopee.com.br/60TpexJ10N",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}

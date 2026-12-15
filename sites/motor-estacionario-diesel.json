@@ -1,0 +1,38 @@
+{
+  "slug": "motor-estacionario-diesel",
+  "projectName": "motor-estacionario-diesel",
+  "siteUrl": "https://motor-estacionario-diesel.pages.dev",
+  "siteName": "Guia da Roça: Motor Estacionário",
+  "title": "Motor Estacionário e Motobomba a Diesel ou Gasolina: Dúvidas Reais (2026)",
+  "description": "Qual motor estacionário comprar para tocar triturador, motobomba de irrigação ou gerador na fazenda? Veja 7HP, 10HP e 13HP.",
+  "niche": "Motores e Irrigação",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-09",
+  "hero": {
+    "badge": "Guia Prático do Produtor Rural",
+    "headline": "Motor Estacionário a Diesel ou Gasolina: Qual Aguenta Mais Serviço na Roça",
+    "subheadline": "Tire dúvidas sobre potência (HP), consumo, partida elétrica e acoplamento em bombas e forrageiras."
+  },
+  "products": [
+    {
+      "name": "Motor Estacionário a Gasolina / Diesel 7HP a 13HP",
+      "bestFor": "Motobombas, trituradores e ensiladeiras",
+      "power": "7HP a 13HP",
+      "flow": "4 Tempos",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://lista.mercadolivre.com.br/motor-estacionario-diesel-10hp",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l4-mojqi5yt8ooz7e"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Motor estacionário a diesel ou gasolina: qual é mais econômico?",
+      "answer": "O motor a gasolina é mais barato na compra e mais leve. Porém, para quem roda muitas horas por dia (irrigação ou trituração diária), o motor a diesel tem vida útil maior e gasta bem menos combustível.",
+      "tip": "Faça a primeira troca de óleo após as primeiras 20 horas de uso (amaciamento).",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://lista.mercadolivre.com.br/motor-estacionario-7hp"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "resfriador-leite-tanque",
+  "projectName": "resfriador-leite-tanque",
+  "siteUrl": "https://resfriador-leite-tanque.pages.dev",
+  "siteName": "Guia da Roça: Resfriador de Leite",
+  "title": "Tanque Resfriador de Leite para Fazenda: Capacidade e Consumo (2026)",
+  "description": "Como escolher tanque resfriador de leite (200L, 500L, 1000L) para manter a qualidade do leite e economizar energia na fazenda.",
+  "niche": "Pecuária Leiteira",
+  "author": "Equipe Campo & Roça",
+  "email": "tradicaoagro2@gmail.com",
+  "adsenseId": "ca-pub-9496112845527598",
+  "updatedAt": "2026-12-10",
+  "hero": {
+    "badge": "Pecuária Leiteira",
+    "headline": "Tanque Resfriador de Leite: Como Dimensionar Litros, Ordenhas e Energia",
+    "subheadline": "Entenda a diferença entre 2 e 4 ordenhas, resfriamento a 4°C e cuidados com a rede elétrica rural."
+  },
+  "products": [
+    {
+      "name": "Acessórios, Termômetro e Limpeza para Tanque Resfriador de Leite",
+      "bestFor": "Controle de temperatura (4°C) e higiene do leite",
+      "power": "Inox 304 / Grau alimentício",
+      "flow": "200L a 2.000L",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=termometro+tanque+resfriador+leite",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Como calcular o tamanho ideal do tanque resfriador de leite?",
+      "answer": "Multiplique sua produção diária de leite pelo número de dias que o caminhão do laticínio demora para coletar (geralmente 2 dias = 4 ordenhas) e deixe 20% de folga.",
+      "tip": "Se você tira 200 litros por dia e a coleta é a cada 2 dias, compre um tanque de pelo menos 500 litros.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=termometro+tanque+resfriador+leite",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Em quanto tempo o tanque deve resfriar o leite a 4°C?",
+      "answer": "Pela norma (IN 76/77), o leite recém-ordenhado (a ~35°C) deve baixar para 4°C em no máximo 3 horas após o término da ordenha, evitando proliferação de bactérias (CBT).",
+      "tip": "Nunca deixe o agitador desligado durante o resfriamento.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=termometro+tanque+resfriador+leite",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Tanque resfriador monofásico ou trifásico: qual consome menos?",
+      "answer": "Até 1.000 litros, modelos monofásicos 220V funcionam muito bem em propriedades rurais. Acima de 1.500 litros, o trifásico tem partida mais suave e melhor rendimento.",
+      "tip": "Instale o tanque em local ventilado e sombreado para o compressor não trabalhar forçado.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=termometro+tanque+resfriador+leite",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "O que fazer se faltar energia elétrica na fazenda com leite no tanque?",
+      "answer": "Mantenha a tampa fechada (o isolamento térmico segura a temperatura por várias horas). Se a queda passar de 4 a 6 horas, será necessário acionar um gerador rural.",
+      "tip": "Um gerador a gasolina de 5KVA a 8KVA costuma segurar tanques pequenos/médios na emergência.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=termometro+tanque+resfriador+leite",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Como limpar o tanque resfriador para não dar acidez no leite?",
+      "answer": "Lave imediatamente após a coleta do caminhão: enxágue com água morna, escove com detergente alcalino clorado, enxágue e finalize com detergente ácido 1x por semana.",
+      "tip": "Use escovas macias próprias para inox para não riscar o interior do tanque.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=termometro+tanque+resfriador+leite",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    }
+  ]
+}
