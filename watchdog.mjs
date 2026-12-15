@@ -14,14 +14,14 @@ const PORTALS = [
 ];
 
 const REPOS = [
-  'encontra-goias',
-  'portable-power-guide',
-  'eurowell-guide',
-  'cake-designer-guia',
-  'nails-master-guia',
-  'vitalbio-review',
-  'homestead-diy-guide',
-  'microsites-agro',
+  { repo: 'encontra-goias', url: 'https://portalencontragoias.com.br' },
+  { repo: 'portable-power-guide', url: 'https://portable-power-guide.pages.dev' },
+  { repo: 'eurowell-guide', url: 'https://eurowell-guide.pages.dev' },
+  { repo: 'cake-designer-guia', url: 'https://cake-designer-guia.pages.dev' },
+  { repo: 'nails-master-guia', url: 'https://nails-master-guia.pages.dev' },
+  { repo: 'vitalbio-review', url: 'https://vitalbio-review.pages.dev' },
+  { repo: 'homestead-diy-guide', url: 'https://homestead-diy-guide.pages.dev' },
+  { repo: 'microsites-agro', url: null },
 ];
 
 const sitesDir = path.join(process.cwd(), 'sites');
@@ -43,6 +43,7 @@ const microsites = fs
 const allSites = [...PORTALS, ...microsites];
 const alerts = [];
 const okLogs = [];
+const sitemapLatest = new Map();
 
 async function fetchWithTimeout(url, options = {}, timeoutMs = 15000) {
   const controller = new AbortController();
@@ -77,6 +78,9 @@ for (const site of allSites) {
       const smXml = await smRes.text();
       if (!smXml.includes('<urlset')) {
         alerts.push(`[SITEMAP INVALIDO] ${site.name} (${site.url}/sitemap.xml)`);
+      } else {
+        const lastmods = [...smXml.matchAll(/<lastmod>([^<]+)<\/lastmod>/g)].map((m) => m[1].trim()).sort().reverse();
+        if (lastmods[0]) sitemapLatest.set(site.url, lastmods[0]);
       }
     }
 
@@ -106,24 +110,44 @@ for (const portal of PORTALS) {
   }
 }
 
-console.log(`Checking GitHub Actions runs for ${REPOS.length} repositories...`);
+console.log(`Checking GitHub Actions runs & sitemap freshness for ${REPOS.length} repositories...`);
 const now = Date.now();
 const tenDaysMs = 10 * 24 * 60 * 60 * 1000;
+const fourteenDaysMs = 14 * 24 * 60 * 60 * 1000;
 const ghHeaders = { Accept: 'application/vnd.github+json', 'User-Agent': 'portfolio-watchdog' };
 if (process.env.GITHUB_TOKEN) {
   ghHeaders.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
 }
 
-for (const repo of REPOS) {
+for (const item of REPOS) {
+  const { repo, url: siteUrl } = item;
   try {
-    const apiUrl = `https://api.github.com/repos/choneicontato-ctrl/${repo}/actions/runs?per_page=3`;
+    const apiUrl = `https://api.github.com/repos/choneicontato-ctrl/${repo}/actions/runs?per_page=10`;
     const res = await fetchWithTimeout(apiUrl, { headers: ghHeaders });
+    if (res.status === 404 && siteUrl) {
+      const latestMod = sitemapLatest.get(siteUrl);
+      if (!latestMod) {
+        alerts.push(`[REPO PRIVADO SEM LASTMOD] choneicontato-ctrl/${repo} (${siteUrl}/sitemap.xml)`);
+      } else {
+        const smAgeMs = now - new Date(latestMod).getTime();
+        if (Number.isNaN(smAgeMs) || smAgeMs > fourteenDaysMs) {
+          const days = Number.isNaN(smAgeMs) ? '?' : Math.round(smAgeMs / (24 * 60 * 60 * 1000));
+          alerts.push(`[SITEMAP DESATUALIZADO HA ${days} DIAS] choneicontato-ctrl/${repo} (lastmod=${latestMod})`);
+        } else {
+          console.log(`Repo ${repo} (private): sitemap fresh (lastmod=${latestMod})`);
+        }
+      }
+      continue;
+    }
     if (!res.ok) {
       alerts.push(`[GITHUB API HTTP ${res.status}] choneicontato-ctrl/${repo}`);
       continue;
     }
     const json = await res.json();
-    const runs = json.workflow_runs || [];
+    const allRuns = json.workflow_runs || [];
+    const runs = repo === 'microsites-agro'
+      ? allRuns.filter((r) => !String(r.path || '').includes('portfolio-watchdog'))
+      : allRuns;
     const latestCompleted = runs.find((r) => r.status === 'completed');
 
     if (!latestCompleted) {
