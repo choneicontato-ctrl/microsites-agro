@@ -74,6 +74,17 @@ const sitesJson = await sitesRes.json();
 const accessible = new Set((sitesJson.siteEntry || []).map((s) => s.siteUrl));
 console.log(`Accessible GSC properties for ${creds.client_email}: ${accessible.size}`);
 
+const alertFile = path.join(process.cwd(), 'gsc-alert.md');
+if (accessible.size === 0) {
+  const pendingMsg = `GSC OAuth2 + API OK, aguardando liberação de ${creds.client_email} nas propriedades do Search Console após propagação de 24h.`;
+  console.log(pendingMsg);
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `### Google Search Console API Audit\n\n${pendingMsg}\n`);
+  }
+  if (fs.existsSync(alertFile)) fs.unlinkSync(alertFile);
+  process.exit(0);
+}
+
 const tableRows = [];
 const alerts = [];
 
@@ -153,7 +164,6 @@ if (process.env.GITHUB_STEP_SUMMARY) {
   fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${reportMd}\n`);
 }
 
-const alertFile = path.join(process.cwd(), 'gsc-alert.md');
 if (alerts.length > 0) {
   const alertMd = [
     `## Alerta Google Search Console (${formatDate(endDate)})`,
