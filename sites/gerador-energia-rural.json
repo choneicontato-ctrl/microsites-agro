@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-16",
   "hero": {
     "badge": "Guia Prático do Produtor Rural",
     "headline": "Gerador de Energia para Fazenda: Como Calcular os Watts Sem Queimar Nada",
@@ -33,6 +33,13 @@
       "tip": "Nunca ligue o gerador diretamente na tomada da casa sem chave reversora.",
       "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
       "mlUrl": "https://lista.mercadolivre.com.br/gerador-energia-rural"
+    },
+    {
+      "question": "O gerador de 3.5 KVA aguenta ligar a ordenhadeira mecânica e a geladeira do sítio?",
+      "answer": "Sim, um gerador de 3000W a 3500W consegue alimentar a ordenhadeira e a geladeira, desde que você some a potência de pico (partida) dos motores elétricos. Equipamentos indutivos exigem mais energia nos primeiros segundos para arrancar, então o ideal é ligá-los em momentos alternados para não sobrecarregar o alternador. Sempre verifique a corrente nominal informada na placa técnica dos seus eletrodomésticos.",
+      "tip": "Confira a amperagem de pico dos motores da sua ordenhadeira para garantir que a partida não ultrapasse a capacidade máxima do gerador.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural&utm_campaign=faq_auto"
     }
   ]
 }
