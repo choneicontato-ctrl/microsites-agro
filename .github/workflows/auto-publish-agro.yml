@@ -2,7 +2,7 @@ name: Auto-Publish Agro Microsites (Cloud)
 
 on:
   schedule:
-    - cron: '0 22 * * *' # Diário às 19:00 BRT (22:00 UTC)
+    - cron: '17 22 * * *' # Diário às 19:17 BRT (22:17 UTC — fora do pico :00)
   workflow_dispatch:
     inputs:
       count:

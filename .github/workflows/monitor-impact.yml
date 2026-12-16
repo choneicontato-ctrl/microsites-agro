@@ -2,7 +2,7 @@ name: Monitor Impact.com API
 
 on:
   schedule:
-    - cron: '0 16 * * *' # Diário às 13:00 BRT (16:00 UTC)
+    - cron: '23 16 * * *' # Diário às 13:23 BRT (16:23 UTC — fora do pico :00)
   workflow_dispatch:
 
 permissions:

@@ -2,7 +2,7 @@ name: Monitor Google Search Console API
 
 on:
   schedule:
-    - cron: '0 13 1,15 * *' # Dias 1 e 15 às 10:00 BRT (13:00 UTC)
+    - cron: '19 13 1,15 * *' # Dias 1 e 15 às 10:19 BRT (13:19 UTC — fora do pico :00)
   workflow_dispatch:
 
 permissions:

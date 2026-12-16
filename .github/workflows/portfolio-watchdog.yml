@@ -2,7 +2,7 @@ name: Portfolio Watchdog (30 Sites + 8 Repos)
 
 on:
   schedule:
-    - cron: '0 12 * * 1' # Segundas às 09:00 BRT (12:00 UTC)
+    - cron: '11 12 * * 1' # Segundas às 09:11 BRT (12:11 UTC — fora do pico :00)
   workflow_dispatch:
 
 permissions:
