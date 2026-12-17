@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-17",
   "hero": {
     "badge": "Guia Prático do Produtor Rural",
     "headline": "Triturador Forrageiro para Fazenda e Sítio: Como Escolher a Potência Certa",
@@ -49,6 +49,13 @@
       "tip": "Se você também quer fazer quirera de milho para galinhas e porcos, escolha um triturador com jogo de peneiras.",
       "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
       "mlUrl": "https://lista.mercadolivre.com.br/triturador-forrageiro-com-peneiras"
+    },
+    {
+      "question": "Consigo usar triturador elétrico 2CV ligado em gerador ou preciso de rede monofásica/trifásica dedicada?",
+      "answer": "Para motores elétricos de 2CV, a partida exige um pico de energia considerável que a maioria dos geradores portáteis comuns não suporta sem desarmar. O ideal é ligá-lo diretamente em uma rede rural com fiação dimensionada adequadamente ou consultar a concessionária local sobre a queda de tensão. Caso utilize gerador, ele deve ter potência nominal e de pico muito superior à do motor do triturador.",
+      "tip": "Confira sempre a voltagem da sua propriedade e a amperagem do disjuntor antes de instalar o equipamento.",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro&utm_campaign=faq_auto"
     }
   ]
 }
