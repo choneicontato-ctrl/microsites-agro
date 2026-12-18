@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-18",
   "hero": {
     "badge": "Guia Prático do Produtor Rural",
     "headline": "Bomba d'Água Solar para Poço, Fazenda e Chácara: Tudo o que Você Precisa Saber",
@@ -86,6 +86,13 @@
       "tip": "Nunca ligue placas de alta tensão direto na bomba sem conferir o limite Voc do controlador.",
       "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Posso usar cabo paralelo comum de energia para ligar a bomba solar 24v no painel?",
+      "answer": "Não é recomendado usar cabo paralelo comum porque ele causa queda de tensão e aquecimento ao longo da distância, reduzindo a vazão da água. O ideal é usar cabo solar específico de cobre estanhado e calcular a bitola correta conforme a distância entre as placas e o poço.",
+      "tip": "Confira a tabela de distância e bitola do fabricante antes de comprar a fiação para evitar perda de potência.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=bomba-solar-roca&utm_campaign=faq_auto"
     }
   ]
 }

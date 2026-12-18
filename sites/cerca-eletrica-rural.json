@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-09",
+  "updatedAt": "2026-12-18",
   "hero": {
     "badge": "Guia Prático do Produtor Rural",
     "headline": "Cerca Elétrica Rural: Como Escolher o Eletrificador Certo Sem Perder Choque",
@@ -72,6 +72,13 @@
       "tip": "Posicione a placa solar voltada para o norte (no Brasil) e sem sombra de árvores.",
       "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
       "mlUrl": "https://lista.mercadolivre.com.br/kit-cerca-eletrica-solar-rural"
+    },
+    {
+      "question": "O painel solar do eletrificador rural carrega a bateria em dias nublados e chuvosos?",
+      "answer": "Sim, o painel solar continua gerando energia através da luz difusa mesmo em dias nublados, embora com menor rendimento. Os kits com painel solar e bateria estacionária de boa capacidade são dimensionados para garantir autonomia de vários dias sem sol direto. Para maior segurança na época de chuvas prolongadas, basta fazer a recarga manual da bateria na tomada periodicamente.",
+      "tip": "Confira se a autonomia da bateria informada pelo fabricante suporta pelo menos três dias sem incidência solar.",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=cerca-eletrica-rural&utm_campaign=faq_auto"
     }
   ]
 }
