@@ -11,6 +11,8 @@ const PORTALS = [
   { name: 'Nails Master Guia', url: 'https://nails-master-guia.pages.dev', ga4: 'G-DTVLWKPC2S', checkNoAgg: true },
   { name: 'VitalBio Review', url: 'https://vitalbio-review.pages.dev', ga4: 'G-C40CK4476Q', checkNoAgg: true },
   { name: 'Homestead DIY Guide', url: 'https://homestead-diy-guide.pages.dev', ga4: 'G-9NT38RN3SY', checkNoAgg: true },
+  { name: 'PawCare Guide', url: 'https://pawcare-guide.pages.dev', ga4: 'G-Y86P3FFQZV', checkNoAgg: true },
+  { name: 'M1 Portal Mozarlândia Goiás', url: 'https://portal-mozarlandia-go.pages.dev', ga4: 'G-WZX972667G', checkNoAgg: true },
 ];
 
 const REPOS = [
@@ -21,6 +23,8 @@ const REPOS = [
   { repo: 'nails-master-guia', url: 'https://nails-master-guia.pages.dev' },
   { repo: 'vitalbio-review', url: 'https://vitalbio-review.pages.dev' },
   { repo: 'homestead-diy-guide', url: 'https://homestead-diy-guide.pages.dev' },
+  { repo: 'pawcare-guide', url: 'https://pawcare-guide.pages.dev' },
+  { repo: 'portal-mozarlandia-go', url: 'https://portal-mozarlandia-go.pages.dev' },
   { repo: 'microsites-agro', url: null },
 ];
 
