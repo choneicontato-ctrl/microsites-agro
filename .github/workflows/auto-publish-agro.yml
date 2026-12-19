@@ -3,6 +3,11 @@ name: Auto-Publish Agro Microsites (Cloud)
 on:
   schedule:
     - cron: '17 22 * * *' # Diário às 19:17 BRT (22:17 UTC — fora do pico :00)
+  push:
+    branches: [main]
+    paths:
+      - 'generator.mjs'
+      - 'sites/**'
   workflow_dispatch:
     inputs:
       count:
@@ -15,6 +20,7 @@ permissions:
 
 jobs:
   update-and-deploy:
+    if: github.event_name != 'push' || github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,12 +29,14 @@ jobs:
           node-version: '20'
 
       - name: Generate new Q&A entries with Gemini
+        if: github.event_name != 'push'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           COUNT_INPUT: ${{ inputs.count || '4' }}
         run: node auto-qa-agro.mjs --count="$COUNT_INPUT"
 
       - name: Commit updated micro-site configs
+        if: github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -40,4 +48,9 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: node deploy-cloud.mjs
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            node deploy-cloud.mjs --all
+          else
+            node deploy-cloud.mjs
+          fi

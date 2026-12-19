@@ -2,67 +2,118 @@
   "slug": "rocadeira-rural",
   "projectName": "rocadeira-rural",
   "siteUrl": "https://rocadeira-rural.pages.dev",
-  "siteName": "Guia da Roça: Roçadeira",
-  "title": "Roçadeira a Gasolina para Roça e Fazenda: Dúvidas Reais e Melhores Modelos (2026)",
-  "description": "Qual roçadeira a gasolina comprar para capim alto, braquiária e pasto? Tire dúvidas sobre cilindradas, mistura de óleo 2T e ofertas na Shopee e Mercado Livre.",
+  "siteName": "Guia da Roça: Roçadeira Rural",
+  "tagline": "Manual técnico independente sobre roçadeiras a gasolina, dimensionamento de cilindradas, mistura 2 tempos, manutenção preventiva e segurança no campo.",
+  "title": "Roçadeira a Gasolina para Roça, Sítio e Fazenda: Guia Técnico, Cilindradas e Manutenção (2026)",
+  "description": "Guia técnico completo para escolher, operar e manter roçadeira a gasolina (43cc, 52cc e 63cc) em pasto, braquiária e chácara: mistura 2T, lâminas, consumo e segurança.",
   "niche": "Máquinas e Ferramentas Rurais",
-  "author": "Equipe Campo & Roça",
+  "author": "Equipe Técnica Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "hero": {
-    "badge": "Guia Prático do Produtor Rural",
-    "headline": "Roçadeira a Gasolina para Sítio e Fazenda: Qual Comprar Sem Quebrar na Primeira Semana",
-    "subheadline": "Respondemos as dúvidas mais comuns sobre cilindradas (43cc vs 52cc vs 63cc), lâmina vs nylon e mistura de óleo 2 tempos."
+    "badge": "Manual Técnico do Produtor Rural",
+    "headline": "Roçadeira a Gasolina para Sítio e Fazenda: Dimensionamento, Manutenção e Escolha Sem Erro",
+    "subheadline": "Entenda na prática a diferença real entre motores 43cc, 52cc e 63cc, proporção correta de óleo 2 tempos, escolha entre nylon ou lâmina de aço e cuidados mecânicos que dobram a vida útil da máquina."
   },
   "products": [
     {
-      "name": "Roçadeira Lateral a Gasolina 52cc (Uso Intenso)",
-      "bestFor": "Capim alto, braquiária e limpeza de pasto",
-      "power": "52cc (aprox. 2.0 HP)",
-      "flow": "Lâmina 3 pontas + carretel nylon",
+      "name": "Roçadeira Lateral a Gasolina 52cc (2 Tempos Uso Intenso)",
+      "bestFor": "Capim alto, braquiária fechada, limpeza de pasto e aceiros",
+      "power": "52cc (~2,0 a 2,2 HP)",
+      "flow": "Tubo rígido 28mm + Lâmina 3 pontas + Carretel nylon",
       "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
       "mlUrl": "https://lista.mercadolivre.com.br/rocadeira-a-gasolina-52cc",
       "image": "https://cf.shopee.com.br/file/br-11134207-820lq-mt17bfeixrlw74"
     },
     {
-      "name": "Roçadeira Costal a Gasolina 43cc / 52cc",
-      "bestFor": "Terrenos inclinados, morros e barrancos",
+      "name": "Roçadeira Costal a Gasolina 43cc / 52cc Ergonômica",
+      "bestFor": "Terrenos inclinados, morros, grotas, pomares e cafezais",
       "power": "43cc a 52cc",
-      "flow": "Eixo flexível ergonômico",
+      "flow": "Motor na mochila costal + eixo flexível anti-vibração",
       "shopeeUrl": "https://s.shopee.com.br/gSJJAuaAY",
       "mlUrl": "https://lista.mercadolivre.com.br/rocadeira-costal-gasolina",
       "image": "https://cf.shopee.com.br/file/sg-11134201-8257s-mvq1i1zf52pv92"
+    },
+    {
+      "name": "Roçadeira Multifuncional 4 em 1 a Gasolina 52cc",
+      "bestFor": "Chácaras e sítios com poda alta, cerca viva e roçada",
+      "power": "52cc (2 Tempos)",
+      "flow": "Acopla roçadeira, motopoda de galhos e podador de cerca viva",
+      "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
+      "mlUrl": "https://lista.mercadolivre.com.br/rocadeira-multifuncional-52cc"
     }
   ],
   "faqs": [
     {
       "question": "Qual a diferença entre roçadeira 43cc, 52cc e 63cc?",
-      "answer": "A 43cc atende bem chácaras e quintais com mato médio. Para fazenda, braquiária fechada e serviço pesado o dia todo, a 52cc entrega o melhor equilíbrio entre força, peso e consumo. Modelos 63cc são mais fortes, porém mais pesados e gastam mais combustível.",
-      "tip": "Para uso diário no sítio, 52cc com cinto duplo confortável faz muita diferença.",
+      "answer": "A cilindrada define o torque disponível quando a lâmina ou o fio de nylon encontra resistência em touceiras densas. Modelos de 43cc são mais leves (cerca de 7,2 kg a 7,8 kg) e consomem menos combustível, sendo ideais para chácaras, pomares, gramados grandes e mato baixo a médio. Já a motorização de 52cc representa o ponto de equilíbrio mais usado em sítios e fazendas no Brasil: entrega torque suficiente para cortar braquiária fechada, capim-colonião jovem e limpeza de cercas sem exigir esforço excessivo do operador. Modelos de 62cc a 65cc oferecem força bruta para desbaste pesado e áreas abandonadas, porém pesam mais no cinto, vibram mais e aumentam o consumo horário de gasolina, exigindo pausas regulares de operação.",
+      "tip": "Para propriedades rurais com mais de 2.000 m² de área de corte, priorize 52cc com tubo de alumínio de 28mm e guidão bi-partido ajustável.",
       "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
       "mlUrl": "https://lista.mercadolivre.com.br/rocadeira-gasolina-52cc-profissional"
     },
     {
       "question": "Qual a mistura certa de óleo 2 tempos na gasolina?",
-      "answer": "A proporção mais comum em roçadeiras modernas é 25:1 (40 ml de óleo 2T para cada 1 litro de gasolina) ou 40:1/50:1 dependendo do óleo e do manual. Nunca use gasolina pura, pois o motor trava em poucos minutos.",
-      "tip": "Use sempre o frasco medidor que acompanha a máquina e misture apenas o que vai usar na semana.",
+      "answer": "Em motores 2 tempos de roçadeiras rurais, o óleo lubrificante não fica em um cárter separado: ele lubrifica pistão, camisa, anéis e rolamentos do virabrequim misturado diretamente à gasolina. Na maioria das máquinas importadas e nacionais de 43cc a 63cc usando óleo mineral comum (classificação JASO FB), a proporção recomendada de fábrica é 25:1 — ou seja, 40 ml de óleo 2 tempos para cada 1 litro de gasolina comum fresca. Quando se utiliza óleo semissintético ou sintético de alta performance homologado pelo fabricante da máquina (JASO FC ou FD, comum em linhas profissionais), o manual pode especificar 40:1 (25 ml/L) ou 50:1 (20 ml/L). Jamais opere com gasolina pura ou mistura guardada há mais de 15 dias, pois o etanol presente na gasolina brasileira absorve umidade, degrada a lubrificação e causa engripamento imediato do cilindro.",
+      "tip": "Use sempre gasolina comum nova (evite gasolina velha de galão) e meça o óleo 2T em frasco graduado antes de agitar o recipiente.",
       "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
       "mlUrl": "https://lista.mercadolivre.com.br/oleo-2-tempos-rocadeira"
     },
     {
       "question": "Quando usar fio de nylon e quando usar lâmina de aço?",
-      "answer": "O fio de nylon é ideal para grama baixa, perto de cercas, muros e árvores (para não ferir o tronco). Já a lâmina de 2 ou 3 pontas é indispensável para capim alto, colonião e mato grosso.",
-      "tip": "Sempre use caneleira, óculos de proteção e protetor auricular ao trabalhar com lâmina.",
+      "answer": "A escolha do acessório de corte protege tanto a caixa de transmissão da roçadeira quanto a segurança do operador. O carretel com fio de nylon (de 2,4 mm a 3,0 mm, redondo ou quadrado) deve ser usado em gramados, acabamento próximo a mourões de cerca, paredes, meio-fio, pedras aparentes e troncos de árvores frutíferas: se atingir um obstáculo rígido, o nylon se rompe sem dar tranco violento no eixo cardã nem danificar a casca das plantas. Já a lâmina de aço de 2 pontas (faca reta) é indicada para pasto fechado e capim fibroso sem pedras, enquanto a lâmina de 3 pontas tritura melhor mato entrelaçado, juquira fina e braquiária alta em terreno previamente inspecionado.",
+      "tip": "Antes de entrar com lâmina de aço em área desconhecida, caminhe pelo terreno para identificar tocos baixos, arames caídos, cupinzeiros e pedras.",
       "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
       "mlUrl": "https://lista.mercadolivre.com.br/lamina-3-pontas-rocadeira"
     },
     {
       "question": "Roçadeira lateral 52cc aguenta mato alto e braquiária pesada no sítio?",
-      "answer": "Sim, a motorização de 52 cilindradas foi projetada para encarar vegetação densa, capim alto e áreas brutas com excelente desempenho em uso contínuo. Sua potência extra evita que o motor afogue ou perca o corte ao encontrar touceiras duras. Acompanhada da lâmina correta, ela substitui o trabalho pesado com alta produtividade.",
-      "tip": "Confira se o modelo possui sistema de amortecimento de vibração para maior conforto durante jornadas longas de trabalho.",
+      "answer": "Sim. A roçadeira lateral de 52 cilindradas com eixo rígido cardã (preferencialmente de 9 estrias e tubo de 28 mm) foi projetada justamente para manter rotação estável em capim-braquiária denso, limpeza de margens de estradas vicinais e formação de aceiros preventivos na seca. Em vegetação muito alta (acima de 80 cm), a técnica correta de campo consiste em trabalhar em duas passadas no movimento pendular da direita para a esquerda: a primeira ceifa a metade superior da touceira para aliviar o peso da palhada, e a segunda faz o rebaixamento próximo ao solo, evitando que o capim enrole no cabeçote de transmissão e superaqueça a embreagem centrífuga.",
+      "tip": "Mantenha a aceleração de trabalho firme ao entrar na touceira; trabalhar com meio gatilho faz a embreagem patinar e aquecer.",
       "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=rocadeira-rural&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Roçadeira costal ou lateral: qual escolher para terreno inclinado e morro?",
+      "answer": "Em terrenos planos ou levemente ondulados, a roçadeira lateral rígida vence pela transmissão direta de potência, menor perda mecânica e facilidade de manutenção. Porém, em encostas íngremes, barrancos de represas, lavouras de café de montanha e grotas, a roçadeira costal leva grande vantagem ergonômica: como o motor fica apoiado nas costas em mochila acolchoada e se liga à haste por um cabo flexível giratório, o operador carrega apenas o peso leve da haste nas mãos e consegue alcançar taludes altos ou baixos sem perder o equilíbrio corporal. O cuidado extra na costal é lubrificar periodicamente o cabo flexível interno com graxa apropriada para evitar rompimento por atrito.",
+      "tip": "Se mais de 50% da sua chácara for barranco ou encosta, a costal reduz drasticamente a fadiga lombar ao fim do dia.",
+      "shopeeUrl": "https://s.shopee.com.br/gSJJAuaAY",
+      "mlUrl": "https://lista.mercadolivre.com.br/rocadeira-costal-gasolina"
+    },
+    {
+      "question": "Como dar partida a frio na roçadeira a gasolina sem afogar o motor?",
+      "answer": "Afogar o motor 2 tempos na primeira partida da manhã é o erro mais comum no campo. O procedimento técnico correto segue quatro etapas simples: 1) Coloque a chave liga/desliga na posição ON, pressione o bulbo injetor transparente (primer) de 5 a 7 vezes até o combustível preencher a bolha sem ar, e feche o afogador (posição CHOKE fechado / para cima); 2) Puxe o cordão retrátil com firmeza até ouvir o primeiro sinal de explosão ('falso pega', geralmente entre 2 e 4 puxadas); 3) Assim que o motor der esse primeiro sinal, abra imediatamente o afogador (posição RUN / aberto) — puxar novamente com o afogador fechado encharca a vela; 4) Puxe mais 1 ou 2 vezes para o motor firmar e deixe aquecer em marcha lenta por 30 segundos antes de acelerar fundo.",
+      "tip": "Se o motor afogar e cheirar forte a gasolina, abra o afogador, segure o acelerador totalmente acionado no chão com segurança ou remova e seque a vela.",
+      "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
+      "mlUrl": "https://lista.mercadolivre.com.br/vela-ignicao-rocadeira-2t"
+    },
+    {
+      "question": "De quantas em quantas horas devo engraxar a ponteira (caixa de transmissão)?",
+      "answer": "A caixa de engrenagens cônicas na ponta da haste (ponteira ou transmissão angular) trabalha em altíssima rotação e sob impacto constante contra o mato. A manutenção preventiva exige verificar e repor graxa específica para engrenagens de alta temperatura (à base de lítio ou bissulfeto de molibdênio para roçadeiras) a cada 15 a 20 horas efetivas de trabalho. Basta soltar o parafuso lateral de lubrificação da ponteira, injetar cerca de 5 a 10 gramas de graxa pela bisnaga (sem estufar completamente para não estourar os retentores quando aquecer) e girar o cabeçote manualmente para distribuir nos dentes.",
+      "tip": "Aproveite a pausa de engraxamento a cada 20 horas para bater e lavar a espuma do filtro de ar com água e sabão neutro, secando bem antes de montar.",
+      "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
+      "mlUrl": "https://lista.mercadolivre.com.br/graxa-transmissao-rocadeira"
+    },
+    {
+      "question": "Qual o consumo médio de gasolina por hora de uma roçadeira 52cc?",
+      "answer": "Em operação real no campo com carburador bem regulado e filtro de ar limpo, uma roçadeira a gasolina de 52cc consome em média entre 0,8 litro e 1,2 litro de mistura por hora trabalhada. Um tanque cheio padrão (que comporta de 1,0 a 1,2 litro) garante aproximadamente 45 a 65 minutos de trabalho contínuo, dependendo se você está usando lâmina de 3 pontas (que exige menos rotação constante e economiza combustível) ou carretel com fio de nylon grosso (que cria maior arrasto aerodinâmico e aumenta o consumo em cerca de 20%). Essa pausa natural a cada tanque é ideal para hidratar o operador, conferir o aperto da porca esquerda da lâmina e deixar o conjunto resfriar por alguns minutos.",
+      "tip": "Nunca reabasteça o tanque com o motor funcionando ou sobre o escapamento recém-desligado; aguarde 3 minutos à sombra antes de abrir a tampa.",
+      "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
+      "mlUrl": "https://lista.mercadolivre.com.br/rocadeira-a-gasolina-52cc"
+    },
+    {
+      "question": "Como guardar a roçadeira parada por mais de 30 dias sem entupir o carburador?",
+      "answer": "Quando a mistura de gasolina com óleo 2T fica parada dentro do carburador de membrana por semanas (como no período seco de entressafra), a gasolina evapora e deixa uma borra resinosa que resseca os diafragmas e entope os microfuros do giclê. Antes de guardar a máquina por mais de 15 a 30 dias, esvazie todo o combustível do tanque de volta para um galão vedado, pressione o bulbo primer para drenar o excesso e dê partida na máquina deixando-a funcionar em marcha lenta até apagar sozinha por falta de combustível. Isso garante que as câmaras internas do carburador fiquem secas e prontas para pegar de primeira na próxima temporada de chuvas.",
+      "tip": "Guarde a máquina limpa de restos úmidos de capim, em local seco e suspensa ou na horizontal sem dobrar mangueiras.",
+      "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
+      "mlUrl": "https://lista.mercadolivre.com.br/kit-reparo-carburador-rocadeira-52cc"
+    },
+    {
+      "question": "Quais EPIs são indispensáveis para operar roçadeira com segurança na roça?",
+      "answer": "Em conformidade com as boas práticas de segurança no trabalho rural (NR-31), operar roçadeira exige proteção contra projeção de pedras/estilhaços em alta velocidade e ruído contínuo do motor 2 tempos. O kit mínimo obrigatório inclui: 1) Protetor facial de tela ou acrílico conjugado com óculos de segurança (óculos sozinhos não protegem o rosto de arames e cascalhos); 2) Protetor auricular tipo concha ou plugue; 3) Caneleiras/perneiras resistentes (essenciais também contra acidentes com animais peçonhentos em capim alto) e botina de couro com biqueira; 4) Luvas antivibração; e 5) Cinto duplo costal bem ajustado aos dois ombros, além de nunca remover a saia protetora plástica/metálica do cabeçote de corte.",
+      "tip": "Mantenha distância mínima de segurança de 15 metros de outras pessoas, animais domésticos, veículos e vidraças durante toda a operação.",
+      "shopeeUrl": "https://s.shopee.com.br/8KrkRG9Jgn",
+      "mlUrl": "https://lista.mercadolivre.com.br/kit-epi-rocadeira-caneleira-viseira"
     }
   ]
 }
