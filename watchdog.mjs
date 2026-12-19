@@ -13,6 +13,7 @@ const PORTALS = [
   { name: 'Homestead DIY Guide', url: 'https://homestead-diy-guide.pages.dev', ga4: 'G-9NT38RN3SY', checkNoAgg: true },
   { name: 'PawCare Guide', url: 'https://pawcare-guide.pages.dev', ga4: 'G-Y86P3FFQZV', checkNoAgg: true },
   { name: 'M1 Portal Mozarlândia Goiás', url: 'https://portal-mozarlandia-go.pages.dev', ga4: 'G-WZX972667G', checkNoAgg: true },
+  { name: 'Haus & Garten Praxis (DE)', url: 'https://haus-garten-praxis.pages.dev', ga4: 'G-7LH784QQ0X', checkNoAgg: true },
 ];
 
 const REPOS = [
@@ -25,6 +26,7 @@ const REPOS = [
   { repo: 'homestead-diy-guide', url: 'https://homestead-diy-guide.pages.dev' },
   { repo: 'pawcare-guide', url: 'https://pawcare-guide.pages.dev' },
   { repo: 'portal-mozarlandia-go', url: 'https://portal-mozarlandia-go.pages.dev' },
+  { repo: 'haus-garten-praxis', url: 'https://haus-garten-praxis.pages.dev' },
   { repo: 'microsites-agro', url: null },
 ];
 
