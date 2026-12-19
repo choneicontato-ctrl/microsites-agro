@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-19",
   "hero": {
     "badge": "Energia Solar no Campo",
     "headline": "Inversor Solar Off-Grid para Fazenda e Sítio: Como Escolher Sem Queimar Aparelhos",
@@ -61,6 +61,13 @@
       "tip": "Use baterias estacionárias ou LiFePO4 próprias para energia solar.",
       "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Inversor de 3000W aguenta tocar a bomba d'água de 1cv no sítio?",
+      "answer": "Motores elétricos como bombas de 1cv exigem uma corrente de partida que pode ser até três vezes maior que a potência nominal de funcionamento. Portanto, um inversor de 3000W onda senoidal pura só dará conta se a bomba tiver partida suave ou se a potência de pico do inversor suportar essa exigência momentânea sem desarmar.",
+      "tip": "Confira sempre a corrente de pico (surto) suportada pelo inversor antes de ligar motores indutivos.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=inversor-solar-offgrid&utm_campaign=faq_auto"
     }
   ]
 }
