@@ -14,6 +14,8 @@ const PORTALS = [
   { name: 'PawCare Guide', url: 'https://pawcare-guide.pages.dev', ga4: 'G-Y86P3FFQZV', checkNoAgg: true },
   { name: 'M1 Portal Mozarlândia Goiás', url: 'https://portal-mozarlandia-go.pages.dev', ga4: 'G-WZX972667G', checkNoAgg: true },
   { name: 'Haus & Garten Praxis (DE)', url: 'https://haus-garten-praxis.pages.dev', ga4: 'G-7LH784QQ0X', checkNoAgg: true },
+  ...['portal-aruana-go','portal-rio-verde-go','portal-jatai-go','portal-cristalina-go','portal-sinop-mt','portal-sorriso-mt','portal-palmas-to','portal-gurupi-to'].map(s => ({ name: s, url: `https://${s}.pages.dev`, ga4: 'G-WZX972667G', checkNoAgg: true })),
+  ...['cuisine-maison-fr','langues-ia-fr','equilibre-zen-fr','productivite-budget-fr','vitalite-europe-fr','guida-italia-eu','hund-kueche-de','fitness-balance-de','musik-sprachen-de','uk-wellness-guide','hogar-gadgets-es','wellness-dach-ad','sante-suisse-fr','europa-benessere-ad'].map(s => ({ name: s, url: `https://${s}.pages.dev`, ga4: 'G-7LH784QQ0X', checkNoAgg: true })),
 ];
 
 const REPOS = [
