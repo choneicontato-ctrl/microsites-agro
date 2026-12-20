@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-20",
   "hero": {
     "badge": "Guia Prático do Produtor Rural",
     "headline": "Motobomba a Gasolina ou Elétrica para Fazenda: Como Escolher Sem Errar",
@@ -61,6 +61,13 @@
       "tip": "Use filtro na entrada do mangote para evitar que areia e folhas travem o rotor.",
       "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Posso usar a motobomba a gasolina 7HP para puxar água direto de um poço artesiano profundo?",
+      "answer": "Não é recomendado, pois a motobomba auto-escorvante de superfície foi projetada para recalque e sucção em desníveis baixos, geralmente até 7 metros de profundidade. Para poços artesianos profundos, o equipamento adequado é a bomba submersa, que consegue empurrar a água de baixo para cima com a pressão necessária. Usar a motobomba a gasolina nessa situação pode queimar o selo mecânico por falta de escorva e vazão insuficiente.",
+      "tip": "Verifique a profundidade exata do nível da água no seu poço ou córrego antes de adquirir o equipamento.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motobomba-agua-rural&utm_campaign=faq_auto"
     }
   ]
 }

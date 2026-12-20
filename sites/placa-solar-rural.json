@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-10",
+  "updatedAt": "2026-12-20",
   "hero": {
     "badge": "Energia Solar no Campo",
     "headline": "Kit Placa Solar para Sítio e Fazenda: Como Montar Energia Própria na Roça",
@@ -61,6 +61,13 @@
       "tip": "Nunca use fio comum de tomada exposto ao sol e à chuva.",
       "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront"
+    },
+    {
+      "question": "Kit off-grid aguenta bomba de água submersa no poço artesiano?",
+      "answer": "Depende da potência da bomba e da corrente de partida do motor, pois motores exigem um pico alto de energia ao ligar. Para tocar bombas com segurança, o inversor do kit precisa suportar essa partida e o banco de baterias deve ser dimensionado para o tempo de uso diário. Recomenda-se usar inversores de onda senoidal pura para não queimar o equipamento.",
+      "tip": "Confirme a potência em watts da sua bomba e some a margem de segurança de pico antes de escolher o inversor do kit.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=placa-solar-rural&utm_campaign=faq_auto"
     }
   ]
 }
