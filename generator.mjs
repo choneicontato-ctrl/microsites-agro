@@ -221,7 +221,12 @@ const layout = (pageTitle, pageDesc, canonicalPath, bodyHtml, { extraHead = '', 
 </body>
 </html>`;
 
-const productsHtml = config.products?.length
+const weekSeed = Math.floor(Date.now() / (7 * 86400000));
+const rawProducts = config.products || [];
+const rotOffset = rawProducts.length ? (weekSeed + slugHash) % rawProducts.length : 0;
+const rotatedProducts = rawProducts.slice(rotOffset).concat(rawProducts.slice(0, rotOffset));
+
+const productsHtml = rotatedProducts.length
   ? `<section class="card-section" aria-labelledby="comparativo">
       <h2 id="comparativo">Comparativo Técnico de Modelos e Configurações (${esc(config.niche)})</h2>
       <p class="section-intro">Compare abaixo as especificações técnicas principais, aplicações recomendadas na propriedade rural e links diretos para verificação de disponibilidade e ficha do fabricante:</p>
@@ -237,7 +242,7 @@ const productsHtml = config.products?.length
             </tr>
           </thead>
           <tbody>
-            ${config.products
+            ${rotatedProducts
               .map(
                 (p) => `<tr>
               <td>
