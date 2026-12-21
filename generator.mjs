@@ -99,18 +99,27 @@ const layout = (pageTitle, pageDesc, canonicalPath, bodyHtml, { extraHead = '', 
 </head>
 <body>
   <div id="ux-read-bar" aria-hidden="true"></div>
-  <header class="site-header">
+  <div class="m1-utility-bar"><div class="container m1-utility-inner"><span>📌 ${esc(config.niche)} · Guia Técnico Independente</span><a href="/sobre.html">Metodologia Editorial</a></div></div>
+  <header class="site-header m1-header">
     <div class="container header-inner">
-      <a href="/" class="brand">${esc(config.siteName)}</a>
-      <nav class="nav" aria-label="Navegação principal">
-        <a href="/">Guia Técnico</a>
-        <a href="/#duvidas-frequentes">Dúvidas (${faqEntries.length})</a>
-        <a href="/#comparativo">Comparativo</a>
-        <a href="/sobre.html">Metodologia</a>
-        <a href="/contato.html">Contato</a>
-      </nav>
+      <a href="/" class="brand">
+        <span class="brand-main">${esc(config.siteName)}</span>
+        <span class="brand-sub">${esc(config.tagline || config.niche)}</span>
+      </a>
+      <a class="btn btn-vitrine" href="${storefrontUrl}" data-track-vitrine="1" data-label="${esc(config.slug)}:header" rel="nofollow sponsored noopener" target="_blank">Vitrine Agro &amp; Pesca &rarr;</a>
     </div>
   </header>
+  <nav class="m1-nav-bar" aria-label="Navegação principal">
+    <div class="container m1-nav-scroll">
+      <a href="/">Início</a>
+      <a href="/#manual-tecnico">Manual Técnico</a>
+      <a href="/#duvidas-frequentes">Dúvidas (${faqEntries.length})</a>
+      <a href="/#comparativo">Comparativo</a>
+      <a href="/sobre.html">Metodologia</a>
+      <a href="/contato.html">Contato</a>
+    </div>
+  </nav>
+  <div class="m1-ticker"><div class="container m1-ticker-inner"><span class="m1-pill">GUIA ATUALIZADO</span><span>${esc(config.title)} — Revisão técnica ${esc(config.updatedAt)}</span></div></div>
   <main class="container">
     <div id="uxRecentBar" class="ux-recent-bar" aria-label="Guias vistos recentemente"></div>
     ${bodyHtml}
@@ -432,11 +441,27 @@ th { background: #f1f5f2; font-weight: 700; }
 .lgpd-banner { position: fixed; bottom: 0; left: 0; right: 0; background: #1b241d; color: #fff; padding: 12px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; z-index: 999; font-size: 0.88rem; }
 .lgpd-banner a { color: #8be0a4; }
 .lgpd-banner button { background: var(--primary); color: #fff; border: 0; padding: 8px 14px; border-radius: 6px; font-weight: 700; cursor: pointer; white-space: nowrap; }
-.site-footer { border-top: 1px solid var(--border); background: var(--surface); margin-top: 40px; padding: 24px 0; font-size: 0.88rem; color: var(--muted); }
+.site-footer { border-top: 4px solid var(--primary); background: var(--header-bg); margin-top: 40px; padding: 26px 0; font-size: 0.88rem; color: #e2e8f0; }
 .footer-inner { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 16px; }
 .footer-links { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
-.footer-links a { color: var(--muted); text-decoration: none; font-weight: 600; }
-.footer-links a:hover { text-decoration: underline; color: var(--primary-dark); }
+.footer-links a { color: var(--header-text); text-decoration: none; font-weight: 700; }
+.footer-links a:hover { text-decoration: underline; }
+.m1-utility-bar { background: #fff; border-bottom: 1px solid var(--border); font-size: 0.75rem; padding: 5px 0; color: var(--muted); }
+.m1-utility-inner { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+.m1-utility-inner a { color: var(--primary-dark); font-weight: 800; text-decoration: none; }
+.m1-header { background: linear-gradient(180deg, var(--primary), var(--header-bg)); color: #fff; border-bottom: 3px solid var(--header-text); padding: 14px 0; }
+.m1-header .header-inner { display: flex; justify-content: space-between; align-items: center; gap: 14px; flex-wrap: wrap; }
+.m1-header .brand { display: flex; flex-direction: column; gap: 2px; text-decoration: none; color: #fff; }
+.m1-header .brand-main { font-size: 1.42rem; font-weight: 800; line-height: 1.15; letter-spacing: -0.02em; }
+.m1-header .brand-sub { font-size: 0.82rem; color: var(--header-text); font-weight: 600; }
+.m1-nav-bar { background: var(--header-bg); position: sticky; top: 0; z-index: 60; box-shadow: 0 2px 6px rgba(0,0,0,0.16); }
+.m1-nav-scroll { display: flex; align-items: center; overflow-x: auto; gap: 4px; height: 40px; }
+.m1-nav-scroll a { color: #fff; text-decoration: none; font-weight: 700; font-size: 0.76rem; padding: 0 12px; height: 100%; display: inline-flex; align-items: center; white-space: nowrap; text-transform: uppercase; letter-spacing: 0.02em; }
+.m1-nav-scroll a:hover { color: var(--header-text); }
+.m1-ticker { background: #f4f6f8; border-bottom: 1px solid var(--border); padding: 6px 0; font-size: 0.79rem; }
+.m1-ticker-inner { display: flex; align-items: center; gap: 10px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.m1-pill { background: var(--primary); color: #fff; font-weight: 800; font-size: 0.68rem; padding: 3px 9px; border-radius: 3px; flex-shrink: 0; }
+.card-section h2, .faq-card h2, .page-card h2 { border-left: 5px solid var(--primary); padding-left: 10px; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; }
