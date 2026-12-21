@@ -80,6 +80,8 @@ const layout = (pageTitle, pageDesc, canonicalPath, bodyHtml, { extraHead = '', 
   <meta name="robots" content="${noIndex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-image-preview:large'}">
   <meta name="google-site-verification" content="55kuE0sP2Dtukig7tH_zu-eEFMsD9rKQxQ2kDETUZsQ">
   <link rel="canonical" href="${esc(config.siteUrl)}${canonicalPath}">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="shortcut icon" href="/favicon.svg">
   <meta property="og:type" content="article">
   <meta property="og:title" content="${esc(pageTitle)}">
   <meta property="og:description" content="${esc(pageDesc)}">
@@ -679,6 +681,7 @@ ${urls.map((u) => `  <url><loc>${esc(config.siteUrl)}${u}</loc><lastmod>${esc(co
 
 fs.writeFileSync(path.join(outDir, 'sitemap.xml'), sitemap);
 fs.writeFileSync(path.join(outDir, 'robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${config.siteUrl}/sitemap.xml\n`);
+{ const _nc=[['#39FF14','#00F5FF'],['#00F5FF','#FF10F0'],['#FF10F0','#FFE600'],['#FFE600','#39FF14'],['#FF5E00','#FFE600'],['#00FF9D','#00F5FF']][Math.abs(slugHash)%6]; const _lb=((config.siteName||'AG').replace(/[^A-Za-z]/g,'').slice(0,2).toUpperCase()||'AG'); fs.writeFileSync(path.join(outDir,'favicon.svg'), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="${_nc[0]}"/><stop offset="100%" stop-color="${_nc[1]}"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#09090B"/><rect x="3" y="3" width="58" height="58" rx="11" fill="none" stroke="url(#g)" stroke-width="4"/><text x="32" y="42" text-anchor="middle" font-family="Arial,sans-serif" font-weight="900" font-size="28" fill="url(#g)">${_lb}</text></svg>\n`); }
 fs.writeFileSync(path.join(outDir, '4f8a2c9e1b7d3a6f5e0c8d2a9b4e7f1c.txt'), '4f8a2c9e1b7d3a6f5e0c8d2a9b4e7f1c\n');
 
 const rssItems = faqEntries
