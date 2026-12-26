@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-26",
   "hero": {
     "badge": "Energia Solar no Campo",
     "headline": "Kit Placa Solar para Sítio e Fazenda: Como Montar Energia Própria na Roça",
@@ -66,6 +66,13 @@
       "question": "Kit off-grid aguenta bomba de água submersa no poço artesiano?",
       "answer": "Depende da potência da bomba e da corrente de partida do motor, pois motores exigem um pico alto de energia ao ligar. Para tocar bombas com segurança, o inversor do kit precisa suportar essa partida e o banco de baterias deve ser dimensionado para o tempo de uso diário. Recomenda-se usar inversores de onda senoidal pura para não queimar o equipamento.",
       "tip": "Confirme a potência em watts da sua bomba e some a margem de segurança de pico antes de escolher o inversor do kit.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=placa-solar-rural&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Como calcular a quantidade de baterias para o kit off-grid funcionar à noite?",
+      "answer": "Você precisa somar o consumo diário em watts-hora de todos os aparelhos que usarão energia sem sol e dividir pela tensão do banco de baterias. É fundamental dimensionar a reserva para pelo menos dois dias de autonomia, garantindo que o sistema não descarregue totalmente em dias nublados e prolongue a vida útil do equipamento.",
+      "tip": "Verifique se a capacidade útil da bateria escolhida suporta a descarga profunda diária sem danificar as células.",
       "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=placa-solar-rural&utm_campaign=faq_auto"
     }
