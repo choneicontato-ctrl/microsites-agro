@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-27",
   "hero": {
     "badge": "Guia Prático do Produtor Rural",
     "headline": "Gerador de Energia para Fazenda: Como Calcular os Watts Sem Queimar Nada",
@@ -45,6 +45,13 @@
       "question": "Gerador a gasolina de 3.5 KVA toca uma chocadeira de ovos e as lâmpadas da granja?",
       "answer": "Sim, um gerador de 3000W a 3500W suporta tranquilamente o funcionamento de uma chocadeira automática e a iluminação básica de LED ou incandescentes da granja. As chocadeiras consomem pouca energia em regime constante, mas fique atento à potência de pico da resistência ao ligar. Esse modelo garante a estabilidade necessária para não perder os ovos durante quedas de rede.",
       "tip": "Some a potência em watts de todas as lâmpadas e da resistência da chocadeira para garantir que não ultrapassem 80% da capacidade nominal do gerador.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Gerador de 3.5 KVA toca uma furadeira, lixadeira e luzes básicas na oficina da chácara?",
+      "answer": "Sim, um gerador a gasolina de 3000W a 3500W consegue alimentar ferramentas manuais e iluminação simultaneamente, desde que você respeite a potência de partida dos equipamentos. Ferramentas com motores elétricos exigem uma corrente inicial maior para dar partida, então o ideal é ligar uma máquina de cada vez para evitar sobrecarga no alternador. Ele é excelente para manutenções rápidas e serviços de reparo longe da rede elétrica principal.",
+      "tip": "Some a potência em watts de todas as ferramentas que pretende usar juntas e adicione 30% de margem para a partida do motor.",
       "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural&utm_campaign=faq_auto"
     }

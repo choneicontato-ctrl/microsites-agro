@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-27",
   "hero": {
     "badge": "Guia Prático do Produtor Rural",
     "headline": "Motor Estacionário a Diesel ou Gasolina: Qual Aguenta Mais Serviço na Roça",
@@ -45,6 +45,13 @@
       "question": "Consigo usar um motor estacionário de 13HP para tocar uma bomba de irrigação e um gerador ao mesmo tempo?",
       "answer": "Não é recomendado acionar dois equipamentos simultaneamente usando a mesma polia, pois isso sobrecarrega o eixo do motor e causa perda de rendimento. O ideal é dimensionar a potência exclusivamente para a demanda da bomba ou utilizar sistemas de engate rápido alternados para cada operação.",
       "tip": "Confirme se o diâmetro do eixo e a rotação por minuto (RPM) do motor são compatíveis com as especificações da polia da sua bomba.",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Motor estacionario de 10HP da conta de tocar um triturador de forragem e uma descascadora de milho?",
+      "answer": "Sim, um motor de 10HP atende bem equipamentos de pequeno porte, mas e preciso verificar a rotacao exigida por cada maquina e a relacao das polias. Alem disso, voce nao deve ligar os dois implementos ao mesmo tempo para evitar sobrecarga e perda de rotacao no trabalho. O ideal e operar um equipamento por vez para garantir a vida util do motor.",
+      "tip": "Confira se o diametro do eixo do motor compativel com as polias das suas maquinas antes de fechar o pedido.",
       "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel&utm_campaign=faq_auto"
     }
