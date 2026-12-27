@@ -75,6 +75,34 @@
       "tip": "Verifique se a capacidade útil da bateria escolhida suporta a descarga profunda diária sem danificar as células.",
       "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=placa-solar-rural&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Placa solar 150W, 340W ou 550W: qual escolher para sítio sem rede elétrica?",
+      "answer": "Placas de 150W a 200W (tensão 12V nominal / ~21V Voc) são fáceis de transportar e ligam direto em controladores PWM/MPPT pequenos. Painéis grandes de 450W a 550W têm melhor custo por Watt, mas exigem obrigatoriamente controlador MPPT que suporte a tensão mais alta (Voc ~49V).",
+      "tip": "Nunca compre painel de 550W para ligar em controlador PWM 12V simples porque você perde grande parte da potência ou queima o aparelho.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=placa-solar-rural"
+    },
+    {
+      "question": "Qual a diferença entre painel solar monocristalino e policristalino na roça?",
+      "answer": "Painéis monocristalinos (células pretas/escuras) têm maior eficiência por metro quadrado e rendem melhor em dias nublados ou calor intenso, ocupando menos espaço no telhado ou suporte.",
+      "tip": "Verifique se a moldura é de alumínio anodizado grosso e vidro temperado antirreflexo.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=placa-solar-rural"
+    },
+    {
+      "question": "Quantos painéis solares preciso para tocar uma geladeira rural ou freezer?",
+      "answer": "Um sistema off-grid típico para geladeira/freezer eficiente + iluminação costuma usar de 2 a 4 placas de 340W–550W (somando ~1.000W a 1.600Wp) ligadas a controlador MPPT, inversor senoidal puro e banco de baterias adequado.",
+      "tip": "Geladeiras inverter consomem bem menos pico de partida do que modelos antigos.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=placa-solar-rural"
+    },
+    {
+      "question": "Como fixar as placas solares contra ventos fortes na propriedade rural?",
+      "answer": "Use perfil de alumínio ou estrutura metálica galvanizada com grampos intermediários e finais, parafusada nas terças do telhado ou em poste de concreto/aço enterrado.",
+      "tip": "Deixe espaço de ventilação atrás das placas para o calor não derrubar a eficiência de geração.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=placa-solar-rural"
     }
   ]
 }

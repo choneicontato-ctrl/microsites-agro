@@ -75,6 +75,34 @@
       "tip": "Confira se a quantidade de ovos informada pelo fabricante é compatível especificamente com o tamanho dos ovos da sua raça de galinha.",
       "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=chocadeira-automatica-ovos&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Qual a temperatura e umidade ideais na chocadeira para ovos de galinha?",
+      "answer": "Para ovos de galinha, a faixa padrão é de 37,5°C a 37,8°C com umidade relativa entre 50% e 55% nos primeiros 18 dias, subindo para 65% a 70% nos últimos 3 dias (eclosão).",
+      "tip": "Use um termo-higrômetro digital independente dentro da bandeja para conferir a leitura do visor.",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=chocadeira-automatica-ovos"
+    },
+    {
+      "question": "Quando desligar a rolagem automática dos ovos na chocadeira?",
+      "answer": "Nos últimos 3 dias antes do nascimento (a partir do 18º dia em galinhas), desligue a viragem automática e retire os ovos das grades rolantes para os pintinhos se posicionarem e bicarem a casca.",
+      "tip": "Evite abrir a tampa durante a eclosão para não perder umidade e ressecar a membrana do ovo.",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=chocadeira-automatica-ovos"
+    },
+    {
+      "question": "Como fazer a ovoscopia para tirar ovos infecundos sem estragar os bons?",
+      "answer": "Por volta do 7º ao 10º dia, use lanterna de ovoscopia em ambiente escuro: ovos férteis mostram rede de vasos sanguíneos e embrião; ovos claros (goros) devem ser retirados para não apodrecerem.",
+      "tip": "Higienize as mãos antes de manusear os ovos e faça a conferência rápida em menos de 10 minutos.",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=chocadeira-automatica-ovos"
+    },
+    {
+      "question": "O que fazer se faltar energia elétrica durante a incubação?",
+      "answer": "Mantenha a chocadeira fechada e cubra com cobertor/manta deixando respiro mínimo para segurar o calor; se sua região oscila muito, modelos bivolt + entrada 12V com bateria salvam a chocada.",
+      "tip": "Ovos entre o 10º e 18º dia toleram quedas curtas de algumas horas melhor do que nos primeiros dias.",
+      "shopeeUrl": "https://s.shopee.com.br/3B9efdYNw9",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=chocadeira-automatica-ovos"
     }
   ]
 }

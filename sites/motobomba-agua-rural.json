@@ -75,6 +75,34 @@
       "tip": "Confirme se a pressão máxima da motobomba é compatível com os limites suportados pelos emissores do seu sistema de gotejamento.",
       "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motobomba-agua-rural&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Qual a diferença entre motobomba autoescorvante e centrífuga comum?",
+      "answer": "A motobomba autoescorvante puxa água mesmo quando há ar na mangueira de sucção (desde que a carcaça esteja cheia de água), sendo ideal para rios, açudes e caminhão-pipa. A centrífuga comum exige tubulação totalmente cheia e válvula de pé bem vedada.",
+      "tip": "Instale sempre válvula de pé de crivo na ponta da sucção para segurar a água e evitar entrada de folhas e pedras.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motobomba-agua-rural"
+    },
+    {
+      "question": "Quantos metros na vertical uma motobomba a gasolina consegue puxar na sucção?",
+      "answer": "Por lei física da pressão atmosférica, nenhuma bomba de superfície puxa água a mais de 7 a 8 metros de desnível vertical na sucção (o ideal é trabalhar até 5 metros). O grande alcance da motobomba é no recalque (empurrar para cima depois dela).",
+      "tip": "Posicione a motobomba o mais próximo possível do nível da água e use mangote rígido que não achate com o vácuo.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motobomba-agua-rural"
+    },
+    {
+      "question": "Como evitar que entre ar na mangueira de sucção e a bomba perca escorva?",
+      "answer": "Qualquer microfuro ou abraçadeira frouxa na mangueira de entrada impede a bomba de puxar água. Use mangote espiralado rígido, espigões com borracha de vedação e duas abraçadeiras fortes em cada emenda.",
+      "tip": "Nunca reduza o diâmetro da mangueira de entrada abaixo da medida da boca da bomba.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motobomba-agua-rural"
+    },
+    {
+      "question": "Posso usar motobomba de 2 tempos ou 4 tempos para irrigar horta por horas seguidas?",
+      "answer": "Para uso contínuo de várias horas por dia, motores 4 tempos (gasolina pura no tanque e óleo separado no cárter) são mais econômicos, menos barulhentos e duram muito mais que os 2 tempos.",
+      "tip": "Confira o nível de óleo do cárter antes de cada partida — muitos modelos têm sensor que corta a faísca se faltar óleo.",
+      "shopeeUrl": "https://s.shopee.com.br/6fjWSAGT65",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motobomba-agua-rural"
     }
   ]
 }

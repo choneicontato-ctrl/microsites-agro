@@ -54,6 +54,62 @@
       "tip": "Confira se o diametro do eixo do motor compativel com as polias das suas maquinas antes de fechar o pedido.",
       "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Motor estacionário diesel 5cv, 7cv ou 10cv: como escolher para triturador ou bomba?",
+      "answer": "Confira primeiro a potência recomendada na placa da máquina acionada (forrageira, ordenhadeira a vácuo, bomba ou betoneira) e escolha o motor com pelo menos 20% a 30% de folga para não trabalhar afogado.",
+      "tip": "Use polias e correias bem alinhadas e tensionadas na medida certa para não forçar o rolamento do virabrequim.",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel"
+    },
+    {
+      "question": "Partida manual (retrátil) ou partida elétrica no motor estacionário diesel?",
+      "answer": "Motores diesel até 7cv têm partida manual leve quando se usa corretamente a alavanca de descompressão. A partir de 10cv (especialmente para uso diário por qualquer operador), a partida elétrica 12V poupa muito esforço.",
+      "tip": "Se pegar com partida elétrica, mantenha bateria 12V carregada e cabos grossos bem apertados.",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel"
+    },
+    {
+      "question": "Como tirar o ar do sistema de combustível se o diesel acabar no meio do serviço?",
+      "answer": "Se secar o tanque, o motor apaga e entra ar na linha injetora. Reabasteça com diesel S10/S500 limpo, abra o parafuso sangrador do filtro até sair combustível sem bolhas, feche e acione a partida com a descompressão.",
+      "tip": "Troque o filtro de diesel regularmente e nunca deixe água acumular no fundo do tanque.",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel"
+    },
+    {
+      "question": "Qual óleo usar no motor estacionário diesel e quando fazer a primeira troca?",
+      "answer": "Utilize óleo específico para motor diesel (API CH-4 / CI-4 15W-40) respeitando o volume exato do cárter. A primeira troca deve ser feita logo após as primeiras 20 horas de amaciamento.",
+      "tip": "Limpe as aletas de refrigeração a ar (ventoinha) quando houver pó de capim para evitar superaquecimento.",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel"
+    },
+    {
+      "question": "Motor estacionário refrigeração a ar ou a água: qual dura mais na roça?",
+      "answer": "Motores até 13cv normalmente são refrigerados a ar — são mais leves, baratos e práticos de transportar. Motores acima de 15cv a 22cv com radiador/água trabalham em temperatura mais estável em jornadas de 8+ horas seguidas.",
+      "tip": "Nunca cubra a entrada de ar da ventoinha durante o funcionamento.",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel"
+    },
+    {
+      "question": "Por que o motor estacionário diesel está soltando fumaça preta ou perdendo força?",
+      "answer": "Fumaça preta indica excesso de combustível para pouco ar (geralmente filtro de ar entupido de poeira) ou sobrecarga na polia/bico injetor sujo. Limpe o filtro de ar antes de mexer na bomba injetora.",
+      "tip": "Fumaça azulada costuma indicar queima de óleo por desgaste de anéis ou excesso de óleo no cárter.",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel"
+    },
+    {
+      "question": "Como guardar o motor estacionário diesel parado na entressafra?",
+      "answer": "Troque o óleo sujo, limpe a poeira externa, deixe o tanque cheio para não condensar umidade interna e dê partida por 10–15 minutos a cada 30 dias.",
+      "tip": "Tampe o bocal do filtro e o escapamento apenas com o motor frio se ficar em galpão aberto.",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel"
+    },
+    {
+      "question": "Posso adaptar motor diesel estacionário em barco de alumínio (rabeta)?",
+      "answer": "Sim, motores estacionários de eixo horizontal com chaveta são muito usados em rabetas no Araguaia e rios do Centro-Oeste/Norte. Confira o diâmetro e tipo do eixo antes de comprar o kit de rabeta.",
+      "tip": "Use suporte com coxins de borracha para absorver vibração no casco.",
+      "shopeeUrl": "https://s.shopee.com.br/9fN81gVn2v",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motor-estacionario-diesel"
     }
   ]
 }

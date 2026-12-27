@@ -54,6 +54,55 @@
       "tip": "Some a potência em watts de todas as ferramentas que pretende usar juntas e adicione 30% de margem para a partida do motor.",
       "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Como calcular a potência (kVA / Watts) do gerador para bomba, ordenhadeira e freezers?",
+      "answer": "Motores elétricos (bombas, ordenhadeiras, compressores de freezer/resfriador) exigem pico de partida de 3x a 4x a potência nominal. Some os aparelhos que ligam juntos e dê folga mínima de 30% no gerador.",
+      "tip": "Ligue primeiro o equipamento de motor mais pesado e só depois conecte freezers e iluminação.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural"
+    },
+    {
+      "question": "Gerador a gasolina ou diesel: qual compensa mais na fazenda?",
+      "answer": "Para uso emergencial esporádico (poucas horas por mês), o gerador a gasolina custa menos e é mais leve. Já para uso frequente/diário ou cargas pesadas contínuas, o diesel dura muito mais e consome menos combustível por hora.",
+      "tip": "Nunca abasteça o gerador com o tanque quente ou motor ligado.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural"
+    },
+    {
+      "question": "Preciso de chave reversora (transferência) para ligar o gerador na rede da sede?",
+      "answer": "Sim — é obrigatório instalar chave reversora (manual ou QTA automático) no padrão de entrada para isolar a rede da concessionária antes de mandar energia do gerador, evitando acidente grave na linha e queima do alternador.",
+      "tip": "Contrate eletricista habilitado para instalar a chave reversora e o aterramento do gerador.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural"
+    },
+    {
+      "question": "Qual a diferença entre gerador monofásico 110/220V e trifásico 220/380V?",
+      "answer": "Se a propriedade usa motores monofásicos e eletrodomésticos comuns, escolha monofásico 110/220V (que entrega toda a potência em uma fase). Gerador trifásico só compensa se você tiver motores trifásicos reais, pois cada fase individual entrega apenas 1/3 da potência total.",
+      "tip": "Verifique a placa do motor da ordenhadeira ou bomba antes de comprar o gerador.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural"
+    },
+    {
+      "question": "Com quantas horas fazer a troca de óleo e amaciamento do gerador novo?",
+      "answer": "Faça a primeira troca de óleo após as primeiras 10 a 20 horas de amaciamento (com carga moderada) e depois siga o intervalo de 50 a 100 horas conforme o manual, usando óleo SAE 10W-30 ou 15W-40 indicado.",
+      "tip": "Se ficar parado meses sem falta de luz, ligue o gerador por 15 minutos a cada 30 dias para não ressecar juntas e carburador.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural"
+    },
+    {
+      "question": "Posso ligar aparelhos eletrônicos sensíveis (TV, modem, inversor) em gerador comum?",
+      "answer": "Geradores sem regulador eletrônico de tensão (AVR) oscilam a voltagem quando muda a carga e podem queimar placas eletrônicas. Prefira modelos com AVR ou tecnologia inverter para cargas sensíveis.",
+      "tip": "Use protetor contra surtos e confira a tensão no voltímetro antes de conectar eletrônicos.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural"
+    },
+    {
+      "question": "Onde instalar o gerador para evitar intoxicação por monóxido de carbono e chuva?",
+      "answer": "Instale sempre em abrigo ventilado, coberto contra chuva e separado da casa ou sala de ordenha, com o escapamento voltado para área aberta.",
+      "tip": "Nunca opere gerador a gasolina ou diesel dentro de cômodos fechados.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural"
     }
   ]
 }

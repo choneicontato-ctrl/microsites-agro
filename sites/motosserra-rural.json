@@ -47,6 +47,62 @@
       "tip": "Confirme no manual do fabricante a especificação exata do óleo recomendado para garantir a validade da garantia do motor.",
       "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motosserra-rural&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Qual tamanho de sabre (14\", 16\", 18\" ou 20\") escolher para limpeza de cerca e lenha na fazenda?",
+      "answer": "Para poda, mourões médios e lenha no sítio, sabres de 16\" a 18\" com motor de 45cc a 58cc equilibram peso e velocidade de corte. Sabres maiores (20\"+) exigem motor acima de 60cc apenas para toras grossas.",
+      "tip": "Sabre curto demais trava em toras grandes; sabre longo demais cansa o operador e reduz giro em motor pequeno.",
+      "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motosserra-rural"
+    },
+    {
+      "question": "Qual a proporção correta de óleo 2 tempos na gasolina da motosserra?",
+      "answer": "Siga rigorosamente o rótulo do fabricante da máquina e do óleo 2T sintético/semissintético (normalmente 25:1 para óleos minerais ou 40:1 / 50:1 para óleos 2T de alta performance). Mistura pobre funde o pistão em minutos.",
+      "tip": "Misture apenas o combustível que vai usar na semana; gasolina velha estraga diafragma do carburador.",
+      "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motosserra-rural"
+    },
+    {
+      "question": "Posso usar óleo queimado de motor para lubrificar a corrente da motosserra?",
+      "answer": "Não é recomendado: óleo queimado contém limalha metálica e resíduos ácidos que destroem a bomba de óleo, entopem canais do sabre e desgastam prematuramente a corrente. Use óleo específico de corrente ou óleo SAE 90/30 limpo.",
+      "tip": "Confira sempre se a ponta do sabre está recebendo um filete fino de óleo antes de começar a cortar.",
+      "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motosserra-rural"
+    },
+    {
+      "question": "Como saber a hora de amolar a corrente da motosserra?",
+      "answer": "Quando a motosserra começa a soltar pó fino (serragem em pó) em vez de cavacos grossos de madeira, ou puxa o corte para um lado, a corrente perdeu o fio. Amole com lima redonda do diâmetro exato do passo da corrente.",
+      "tip": "Corrente cega força o motor, esquenta o sabre e aumenta muito o risco de rebote (kickback).",
+      "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motosserra-rural"
+    },
+    {
+      "question": "Preciso de documento (LPU / IBAMA) para ter e transportar motosserra no Brasil?",
+      "answer": "Sim — no Brasil a legislação exige registro de Licença para Porte e Uso (LPU) no Ibama (CTF/APP) para motosserras, renovável conforme norma vigente, além da Nota Fiscal do equipamento.",
+      "tip": "Nunca transporte motosserra sem nota fiscal e registro ativo, especialmente em rodovias e áreas rurais fiscalizadas.",
+      "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motosserra-rural"
+    },
+    {
+      "question": "Por que a motosserra afoga fácil na partida e como destravar?",
+      "answer": "Esquecer o afogador puxado após o primeiro sinal de explosão (espirro) encharca a vela. Se afogar, feche o afogador, retire a vela para secar, puxe a cordinha 5 vezes sem vela e monte tudo de volta.",
+      "tip": "Sempre acione o freio de corrente antes de dar partida no chão.",
+      "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motosserra-rural"
+    },
+    {
+      "question": "Quais EPIs são indispensáveis para operar motosserra com segurança na roça?",
+      "answer": "Calça/perneira anticorte, botina com biqueira, capacete com viseira telada, protetor auricular e luvas aderentes reduzem drasticamente acidentes graves por rebote ou quebra de corrente.",
+      "tip": "Nunca corte acima da altura dos ombros nem trabalhe sozinho em área isolada.",
+      "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motosserra-rural"
+    },
+    {
+      "question": "Como regular a tensão certa da corrente no sabre?",
+      "answer": "A corrente deve ficar justa na canaleta do sabre (sem barriga embaixo), mas deslizando livremente com a mão (com luva e motor desligado), permitindo erguer levemente os elos uns 3 mm.",
+      "tip": "Com a corrente nova, reajuste a tensão após os primeiros 15 minutos de corte por causa da dilatação.",
+      "shopeeUrl": "https://s.shopee.com.br/1Li0UHisZG",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=motosserra-rural"
     }
   ]
 }

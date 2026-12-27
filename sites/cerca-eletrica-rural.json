@@ -86,6 +86,41 @@
       "tip": "Verifique se o suporte da placa permite ajuste de inclinação para facilitar a limpeza periódica de poeira e dejetos de pássaros.",
       "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=cerca-eletrica-rural&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Qual a diferença entre eletrificador de cerca rural 12V, bivolt e solar?",
+      "answer": "O modelo bivolt atende piquetes perto da sede com energia elétrica estável. O 12V/solar leva choque para pastos distantes sem rede elétrica, usando painel solar e bateria estacionária.",
+      "tip": "Em áreas sujeitas a quedas de energia, modelos híbridos (rede + bateria 12V) evitam que o gado saia do piquete.",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=cerca-eletrica-rural"
+    },
+    {
+      "question": "Como dimensionar corretamente o aterramento da cerca elétrica rural?",
+      "answer": "Mais de 80% das falhas de choque vêm de aterramento fraco. Instale no mínimo 3 hastes cobreadas de 2,4m espaçadas a 3 metros entre si, em solo úmido, ligadas com cabo contínuo e conectores firmes.",
+      "tip": "Nunca use o mesmo aterramento da rede elétrica da casa ou do curral para o eletrificador.",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=cerca-eletrica-rural"
+    },
+    {
+      "question": "Quantos Joules reais preciso para conter gado de corte, vaca leiteira ou cavalo?",
+      "answer": "Para piquetes limpos e pequenos, aparelhos de 1 a 3 Joules liberados resolvem. Já para grandes extensões, capim encostando ou gado zebuíno mais rústico, prefira aparelhos entre 4 e 10 Joules liberados.",
+      "tip": "Compare sempre Joules liberados (saída real) e não apenas \"alcance em km\" de propaganda.",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=cerca-eletrica-rural"
+    },
+    {
+      "question": "Arame liso ovalado ou fio eletroplástico: onde usar cada um?",
+      "answer": "Use arame liso galvanizado de alta resistência nas cercas divisórias fixas e principais. Deixe o fio eletroplástico apenas para cercas móveis de piquete rotacionado de curta distância.",
+      "tip": "Nunca use arame farpado eletrificado por risco grave de ferimentos em animais e pessoas.",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=cerca-eletrica-rural"
+    },
+    {
+      "question": "Como proteger o eletrificador contra raios na fazenda?",
+      "answer": "Instale kit para-raios específico com bobina de choque (indutor) entre o eletrificador e a linha da cerca, com aterramento próprio separado do terra principal da cerca.",
+      "tip": "Desligue da tomada e desconecte a cerca durante tempestades severas se o aparelho ficar na sede.",
+      "shopeeUrl": "https://s.shopee.com.br/1CcVtKfLV",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=cerca-eletrica-rural"
     }
   ]
 }

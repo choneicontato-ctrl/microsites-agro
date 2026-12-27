@@ -74,6 +74,34 @@
       "tip": "Confirme se o fornecedor possui o perfil exato da guarnição compatível com a marca e a litragem do seu tanque.",
       "shopeeUrl": "https://shopee.com.br/search?keyword=termometro+tanque+resfriador+leite",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=resfriador-leite-tanque&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Tanque resfriador de leite 2 ordenhas ou 4 ordenhas: qual escolher?",
+      "answer": "Se o caminhão do laticínio coleta dia sim, dia não (48 horas), dimensione o tanque para 4 ordenhas com folga de 20% para picos de safra. Se a coleta é diária, o de 2 ordenhas atende — mas ter folga para 4 ordenhas protege contra atrasos de caminhão na época das chuvas.",
+      "tip": "Confira a tensão elétrica real da fazenda (monofásico 220V ou trifásico) antes da compra.",
+      "shopeeUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=resfriador-leite-tanque",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=resfriador-leite-tanque"
+    },
+    {
+      "question": "Tanque de expansão direta ou banco de gelo: qual resfria mais rápido?",
+      "answer": "O tanque de expansão direta (evaporador soldado no fundo em inox AISI 304) resfria o leite diretamente a ~4°C com alta eficiência energética e manutenção mais simples para pequenas e médias propriedades.",
+      "tip": "Verifique a espessura da chapa de inox e se o isolamento térmico é de poliuretano injetado de alta densidade.",
+      "shopeeUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=resfriador-leite-tanque",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=resfriador-leite-tanque"
+    },
+    {
+      "question": "Qual a regra de temperatura e tempo máximo para resfriar o leite conforme a IN 76/77?",
+      "answer": "Pelas normas brasileiras (IN 76/77 do MAPA), o leite cru refrigerado deve atingir no máximo 4,0°C em até 3 horas após o término da ordenha (e manter-se até 4°C/5°C na coleta) para preservar qualidade e evitar penalização no pagamento.",
+      "tip": "Nunca desligue o agitador programado — ele garante resfriamento homogêneo sem congelar o leite no fundo.",
+      "shopeeUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=resfriador-leite-tanque",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=resfriador-leite-tanque"
+    },
+    {
+      "question": "Como evitar que o leite congele nas paredes do tanque resfriador?",
+      "answer": "Nunca ligue o compressor com menos de 10% a 15% da capacidade do tanque (quando a lâmina do agitador ainda não está coberta pelo leite) e confira a calibração da sonda termostática regularmente.",
+      "tip": "Leite congelado rompe glóbulos de gordura e altera análises do laticínio.",
+      "shopeeUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=resfriador-leite-tanque",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=resfriador-leite-tanque"
     }
   ]
 }

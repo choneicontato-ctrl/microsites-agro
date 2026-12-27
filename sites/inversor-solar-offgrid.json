@@ -75,6 +75,34 @@
       "tip": "Confira a corrente de pico (surge power) especificada na etiqueta do motor da sua máquina e compare com a capacidade máxima de pico do inversor.",
       "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=inversor-solar-offgrid&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Qual a diferença entre inversor onda senoidal pura e onda modificada na roça?",
+      "answer": "O inversor de onda senoidal pura entrega energia limpa igual à da concessionária, rodando geladeira, freezer, bomba, TV e ferramentas sem aquecimento nem zumbido. O de onda modificada serve só para lâmpadas simples e carregadores.",
+      "tip": "Para qualquer motor elétrico ou geladeira rural, compre obrigatoriamente onda senoidal pura.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=inversor-solar-offgrid"
+    },
+    {
+      "question": "Sistema off-grid 12V, 24V ou 48V: qual escolher para sítio ou chácara?",
+      "answer": "Para sistemas pequenos até 1.000W (luz e TV), 12V funciona bem. Entre 1.500W e 3.000W (com geladeira), prefira 24V. Acima de 3.000W para casa inteira com bombas/freezer, 48V usa cabos mais finos e aquece menos.",
+      "tip": "A voltagem de entrada do inversor deve ser exatamente igual à do banco de baterias.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=inversor-solar-offgrid"
+    },
+    {
+      "question": "Quantas baterias estacionárias ou LiFePO4 preciso para passar a noite?",
+      "answer": "Calcule o consumo noturno em Wh (ex.: geladeira + 4 lâmpadas + roteador ≈ 1.200Wh/noite). Em baterias de chumbo-ácido estacionárias, nunca descarregue mais de 50% (precisa do dobro de capacidade). Baterias LiFePO4 suportam até 80–90% de descarga útil com vida muito maior.",
+      "tip": "Use sempre disjuntor DC e fusível mega próximo ao polo positivo da bateria.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=inversor-solar-offgrid"
+    },
+    {
+      "question": "Inversor híbrido com MPPT integrado vale mais a pena que peças separadas?",
+      "answer": "O inversor híbrido off-grid já une inversor senoidal puro, controlador MPPT e carregador AC (para gerador/rede) em um único gabinete, simplificando fiação e proteções.",
+      "tip": "Verifique a faixa de tensão MPPT (Voc máximo) antes de ligar as placas em série.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=inversor-solar-offgrid"
     }
   ]
 }

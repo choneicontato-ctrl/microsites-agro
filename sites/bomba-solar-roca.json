@@ -100,6 +100,55 @@
       "tip": "Verifique se a espessura do cabo de extensão é adequada à potência da bomba para evitar queda de tensão na longa distância.",
       "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=bomba-solar-roca&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Como calcular a altura manométrica total (AMT) para escolher a bomba solar?",
+      "answer": "A altura manométrica total soma: 1) profundidade dinâmica da água no poço, 2) desnível até a caixa d'água elevada e 3) perdas por atrito nos canos e curvas (cerca de 10% a 15% do trecho horizontal). Consulte a curva de vazão da bomba para garantir entrega na altura final.",
+      "tip": "Nunca compre bomba pela altura máxima (vazão zero); escolha um modelo que trabalhe na faixa intermediária da curva.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=bomba-solar-roca"
+    },
+    {
+      "question": "Qual a diferença entre bomba solar helicoidal e centrífuga?",
+      "answer": "A bomba helicoidal (parafuso) gera alta pressão para poços fundos com menor potência solar, enquanto a centrífuga multiestágio entrega maior volume por hora em alturas médias para gado e irrigação.",
+      "tip": "Para água com areia fina, a centrífuga tende a desgastar menos o rotor do que a helicoidal.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=bomba-solar-roca"
+    },
+    {
+      "question": "Quantos litros de água por dia preciso para abastecer gado de corte ou leite?",
+      "answer": "Um bovino adulto consome em média 40 a 60 litros/dia (podendo passar de 80 L/dia em vacas leiteiras no verão). Multiplique o lote por 60 L, considere 5 horas de sol pleno e use reservatório para 48 horas.",
+      "tip": "50 cabeças pedem cerca de 3.000 L/dia — uma bomba entregando 700 L/h em sol pleno atende com folga.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=bomba-solar-roca"
+    },
+    {
+      "question": "Como proteger a bomba solar contra funcionamento a seco?",
+      "answer": "Controladores MPPT modernos têm entrada para sensor de nível no poço e boia elétrica na caixa d'água, desligando o motor automaticamente quando falta água e religando quando o nível sobe.",
+      "tip": "Instale o sensor inferior cerca de 1 metro acima da sucção da bomba.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=bomba-solar-roca"
+    },
+    {
+      "question": "Qual mangueira ou cano usar na subida do poço artesiano com bomba solar?",
+      "answer": "Use PEAD ou PVC roscável/soldável de 25mm ou 32mm com válvula de retenção na saída da bomba para a coluna d'água não voltar ao desligar o sol.",
+      "tip": "Sustente o peso da bomba com cabo de aço inox ou corda grossa na alça, nunca pelo fio elétrico.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=bomba-solar-roca"
+    },
+    {
+      "question": "Vale a pena usar bomba solar 12V em bateria ou direto na placa?",
+      "answer": "Bombas 12V pequenas podem trabalhar em bateria estacionária com controlador PWM/MPPT. Acima de 200W, ligar direto nos painéis via driver MPPT dispensa troca periódica de baterias.",
+      "tip": "Se usar bateria, instale controlador com corte por baixa tensão.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=bomba-solar-roca"
+    },
+    {
+      "question": "Qual a inclinação e manutenção das placas solares na roça?",
+      "answer": "Aponte para o Norte geográfico com inclinação próxima à latitude local (15° a 20° em GO/MT/TO), livre de sombras entre 9h e 15h, lavando poeira no início da manhã a cada 30 dias.",
+      "tip": "Nunca jogue água fria no vidro quente ao meio-dia para evitar choque térmico.",
+      "shopeeUrl": "https://s.shopee.com.br/7AflZgcMUv",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=bomba-solar-roca"
     }
   ]
 }

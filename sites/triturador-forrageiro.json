@@ -63,6 +63,55 @@
       "tip": "Confirme se o equipamento já vem de fábrica com o jogo completo de peneiras para grãos e forrageiras.",
       "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Triturador forrageiro elétrico ou a gasolina/diesel: qual escolher na propriedade?",
+      "answer": "Se o picador fica fixo no galpão com energia monofásica estável (2 cv a 3 cv) ou trifásica, o modelo elétrico é mais silencioso e econômico. Já para picar capim direto no pasto ou onde a rede oscila muito (fim de linha), o modelo a gasolina/diesel não perde rotação.",
+      "tip": "Em fim de rede monofásica com queda de tensão, motor elétrico perde força e pode queimar — meça a voltagem sob carga antes.",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro"
+    },
+    {
+      "question": "Qual a diferença entre picador de capim (cana/napier) e triturador de grãos (milho/espiga)?",
+      "answer": "O triturador forrageiro completo possui funil superior para grãos/espigas (com peneiras intercambiáveis para quirera ou fubá) e bica lateral para capim-elefante, BRS Capiaçu e cana. Picadores simples cortam só forragem verde sem peneira para grãos.",
+      "tip": "Troque a peneira de acordo com a categoria animal (fubá fino para aves/suínos, quirera grossa para bovinos).",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro"
+    },
+    {
+      "question": "Como regular a contra-faca e amolar as facas do triturador forrageiro?",
+      "answer": "Mantenha as facas de corte sempre bem afiadas e ajustadas próximas à contra-faca (folga mínima de ~1 mm sem encostar). Facas cegas \"mastigam\" o capim em vez de picar, gerando bucha, esforço no motor e silagem de baixa qualidade.",
+      "tip": "Desligue da tomada ou retire o cabo da vela antes de abrir a tampa do rotor para limpar ou amolar.",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro"
+    },
+    {
+      "question": "Quantos cv precisa para picar BRS Capiaçu e cana-de-açúcar sem embuchar?",
+      "answer": "Para produção pequena de até 10–15 animais, motores elétricos de 2 cv a 3 cv atendem com alimentação gradual. Para lotes maiores ou uso contínuo em silagem com Capiaçu maduro, prefira modelos de 5 cv a 7,5 cv (ou motor estacionário 7cv+).",
+      "tip": "Nunca empurre o capim para dentro da bica com a mão ou barra de ferro — use apenas o próximo feixe de capim.",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro"
+    },
+    {
+      "question": "Como fazer a manutenção das peneiras, martelos e correias do triturador?",
+      "answer": "Inspecione semanalmente o desgaste dos martelos móveis (muitos permitem virar os cantos para dobrar a vida útil), verifique a tensão da correia e limpe restos de capim úmido após o uso para não enferrujar a câmara.",
+      "tip": "Guarde sempre em local seco e lubrifique os mancais/graxeiras conforme o manual.",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro"
+    },
+    {
+      "question": "Posso usar o triturador forrageiro para fazer silagem de milho ou sorgo?",
+      "answer": "Sim, desde que o modelo seja dimensionado para massa verde contínua e você use a regulagem correta para picar entre 1 cm e 2 cm (tamanho ideal para compactação e fermentação sem bolsas de ar na lona).",
+      "tip": "Partículas muito grandes dificultam a compactação da silagem e causam perda por fungos.",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro"
+    },
+    {
+      "question": "Por que o triturador forrageiro está vibrando muito quando liga?",
+      "answer": "Vibração forte indica faca/martelo quebrado, desequilíbrio de peso no rotor (nunca troque apenas uma faca sem balancear o par) ou base frouxa no chão.",
+      "tip": "Fixe o triturador em base de concreto ou chassi firme com coxins e parafusos bem apertados.",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro"
     }
   ]
 }

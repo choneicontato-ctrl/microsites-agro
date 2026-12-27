@@ -74,6 +74,34 @@
       "tip": "Confira se o modelo escolhido já vem com filtro de entrada compatível com a sua rotina de ordenha.",
       "shopeeUrl": "https://shopee.com.br/search?keyword=desnatadeira+de+leite+eletrica",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica&utm_campaign=faq_auto"
+    },
+    {
+      "question": "Qual a temperatura ideal do leite para passar na desnatadeira elétrica?",
+      "answer": "O leite deve estar morno, entre 35°C e 40°C (logo após a ordenha ou aquecido em banho-maria). Leite frio entope os discos com gordura solidificada e reduz drasticamente a separação do creme.",
+      "tip": "Nunca passe leite fervido ou com coágulos sem antes coar em pano fino/peneira.",
+      "shopeeUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica"
+    },
+    {
+      "question": "Como regular a espessura do creme (nata) na desnatadeira?",
+      "answer": "No topo do tambor existe um parafuso regulador de creme: girar para dentro deixa a nata mais grossa (menor volume, maior teor de gordura); girar para fora deixa o creme mais fino e fluido.",
+      "tip": "Faça pequenos ajustes de 1/4 de volta com o tambor limpo e teste em um litro de leite antes do lote todo.",
+      "shopeeUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica"
+    },
+    {
+      "question": "Quantos pratos/discos internos devo montar e como evitar vibração?",
+      "answer": "Monte todos os discos numerados na ordem correta, aperte a porca superior até a marca de alinhamento e deixe o motor atingir rotação total antes de abrir a torneira do leite.",
+      "tip": "Apoie os pés da desnatadeira em bancada nivelada e firme para preservar o rolamento do eixo.",
+      "shopeeUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica"
+    },
+    {
+      "question": "Qual a diferença entre bojo de alumínio e aço inox na desnatadeira?",
+      "answer": "O aço inox alimentício não oxida, não altera sabor com ácidos do leite e suporta detergentes alcalinos/ácidos de laticínio, sendo obrigatório para quem busca padronização sanitária.",
+      "tip": "Lave todas as peças imediatamente após o uso para não secar caseína entre os discos.",
+      "shopeeUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica"
     }
   ]
 }
