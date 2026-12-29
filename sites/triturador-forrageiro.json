@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-23",
+  "updatedAt": "2026-12-29",
   "hero": {
     "badge": "Guia Prático do Produtor Rural",
     "headline": "Triturador Forrageiro para Fazenda e Sítio: Como Escolher a Potência Certa",
@@ -112,6 +112,13 @@
       "tip": "Fixe o triturador em base de concreto ou chassi firme com coxins e parafusos bem apertados.",
       "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro"
+    },
+    {
+      "question": "Qual disjuntor e bitola de fio usar para ligar o triturador forrageiro de 3CV sem desarmar a rede?",
+      "answer": "Motores de 3CV exigem uma instalação elétrica dedicada para suportar a alta corrente de partida sem queda de tensão. Utilize cabos com bitola mínima de 4mm² ou 6mm² dependendo da distância do relógio, e um disjuntor térmico adequado, geralmente na faixa de 25A a 30A para 220V. Ligar o equipamento em extensões longas ou fios finos causa superaquecimento do enrolamento e queima prematura do motor.",
+      "tip": "Confira se a sua rede rural é monofásica, bifásica ou trifásica antes de adquirir o motor de 3CV para garantir compatibilidade com a chave magnética.",
+      "shopeeUrl": "https://s.shopee.com.br/1159hnbAno",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=triturador-forrageiro&utm_campaign=faq_auto"
     }
   ]
 }
