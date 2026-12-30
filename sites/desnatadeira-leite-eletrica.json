@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-30",
   "hero": {
     "badge": "Laticínios na Fazenda",
     "headline": "Desnatadeira de Leite Elétrica e Manual: Como Fazer Nata e Manteiga em Casa",
@@ -102,6 +102,13 @@
       "tip": "Lave todas as peças imediatamente após o uso para não secar caseína entre os discos.",
       "shopeeUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica"
+    },
+    {
+      "question": "Posso ligar a desnatadeira elétrica direto no inversor ou gerador da fazenda?",
+      "answer": "Sim, mas é fundamental que o gerador ou inversor tenha potência estável e suporte o pico de partida do motor elétrico da desnatadeira. Oscilações fortes na rede podem queimar a placa ou o bobinamento do motor, além de desregular a rotação ideal necessária para a separação correta da nata. Na roça, sempre recomendamos o uso de um estabilizador adequado se a energia oscilar muito.",
+      "tip": "Confirme a potência em watts do motor da desnatadeira e verifique se a sua fonte de energia na chácara suporta essa carga sem quedas de tensão.",
+      "shopeeUrl": "https://shopee.com.br/search?keyword=desnatadeira+de+leite+eletrica",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=desnatadeira-leite-eletrica&utm_campaign=faq_auto"
     }
   ]
 }
