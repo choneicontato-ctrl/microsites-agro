@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-31",
   "hero": {
     "badge": "Energia Solar no Campo",
     "headline": "Inversor Solar Off-Grid para Fazenda e Sítio: Como Escolher Sem Queimar Aparelhos",
@@ -103,6 +103,13 @@
       "tip": "Verifique a faixa de tensão MPPT (Voc máximo) antes de ligar as placas em série.",
       "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=inversor-solar-offgrid"
+    },
+    {
+      "question": "Inversor de 3000W aguenta ligar a chocadeira de ovos e a lâmpada do galpão juntas?",
+      "answer": "Sim, um inversor de onda senoidal pura de 3000W aguenta tranquilamente a chocadeira e a iluminação do galpão, pois o consumo combinado dessas cargas é baixo e estável. Contudo, é fundamental verificar a corrente de pico na partida das resistências ou do motor de tombamento automático da chocadeira para evitar o desarme por sobrecarga.",
+      "tip": "Confira a potência de pico (surto) informada no manual da chocadeira antes de dimensionar o banco de baterias.",
+      "shopeeUrl": "https://s.shopee.com.br/9pgYbtdjdx",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=inversor-solar-offgrid&utm_campaign=faq_auto"
     }
   ]
 }
