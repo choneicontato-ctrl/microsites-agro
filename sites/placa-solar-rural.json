@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2027-01-01",
   "hero": {
     "badge": "Energia Solar no Campo",
     "headline": "Kit Placa Solar para Sítio e Fazenda: Como Montar Energia Própria na Roça",
@@ -103,6 +103,13 @@
       "tip": "Deixe espaço de ventilação atrás das placas para o calor não derrubar a eficiência de geração.",
       "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=placa-solar-rural"
+    },
+    {
+      "question": "Como proteger o inversor e o controlador solar contra raios e surtos na rede do sítio?",
+      "answer": "Áreas rurais são muito afetadas por descargas atmosféricas e variações de tensão que podem queimar o equipamento off-grid. Por isso, é obrigatório instalar DPS (Dispositivo de Proteção contra Surto) adequado para corrente contínua entre as placas e o controlador, além de um bom sistema de aterramento com haste de cobre. Isso desvia a energia excedente dos raios direto para o solo, salvando sua placa e suas baterias.",
+      "tip": "Confirme se o kit já vem com os DPS e disjuntores dimensionados corretamente para a tensão do seu painel.",
+      "shopeeUrl": "https://s.shopee.com.br/8VBB1Tdfiq",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=placa-solar-rural&utm_campaign=faq_auto"
     }
   ]
 }

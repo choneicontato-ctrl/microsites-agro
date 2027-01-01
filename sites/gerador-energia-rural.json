@@ -9,7 +9,7 @@
   "author": "Equipe Campo & Roça",
   "email": "tradicaoagro2@gmail.com",
   "adsenseId": "ca-pub-9496112845527598",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2027-01-01",
   "hero": {
     "badge": "Guia Prático do Produtor Rural",
     "headline": "Gerador de Energia para Fazenda: Como Calcular os Watts Sem Queimar Nada",
@@ -103,6 +103,13 @@
       "tip": "Nunca opere gerador a gasolina ou diesel dentro de cômodos fechados.",
       "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
       "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural"
+    },
+    {
+      "question": "Gerador de 3.5 KVA toca cercas elétricas de longa distância e o carregador do trator?",
+      "answer": "Sim, um gerador de 3.5 KVA consegue alimentar eletrificadores de cerca elétrica de grande alcance sem problemas, pois o consumo deles é baixo. Porém, para o carregador de bateria do trator, verifique se a corrente de partida não ultrapassa a capacidade máxima do gerador para evitar sobrecarga no painel.",
+      "tip": "Confira a potência de pico do gerador e a demanda do seu carregador antes de ligar.",
+      "shopeeUrl": "https://s.shopee.com.br/2BH75t2nlc",
+      "mlUrl": "https://collshp.com/tradicaoagronegocio?view=storefront&utm_source=microsite&utm_medium=gerador-energia-rural&utm_campaign=faq_auto"
     }
   ]
 }
